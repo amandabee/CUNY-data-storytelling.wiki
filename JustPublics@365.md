@@ -1,0 +1,1 @@
+Links and notes for Aug 9 Workshop
