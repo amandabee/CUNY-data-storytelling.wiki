@@ -1,5 +1,8 @@
 Links and notes for Aug 9 Workshop
-# Aug 9 2013 URLs
+
+# Who, exactly, are you?
+
+# Presentation URLs
 
 Presidential Pardons
 http://www.propublica.org/article/shades-of-mercy-presidential-forgiveness-heavily-favors-whites
