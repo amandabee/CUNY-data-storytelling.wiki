@@ -1,0 +1,75 @@
+Every year, students ask for a guide to important Excel tips and tricks. The truth is that everyone has their own favorites, but ... we'll take a stab at assembling some here. Most of these tricks work just as well in LibreOffice Calc, which is my (Amanda's) preferred spreadsheet tool. 
+
+Feel free to add your two cents:
+
+### Ditching the Mouse
+The best way to get faster at using Excel is to quit using the mouse for basic operations like Save, Copy and Paste. If you don't already compulsively hit `⌘s` every time you stop to think, start doing that now. And start using `⌘x` to cut, `⌘c` to copy, and `⌘v`to paste. 
+
+One more keyboard shortcut to commit to memory: `⌘z` or "undo" -- if you do something wonky and you aren't even sure what the heck you just did, `⌘z`.
+
+
+### Cell references
+
+[Payscale prepared a list](http://www.payscale.com/data-packages/ceo-income/fortune-100) of CEO Salaries and median employee pay for the companies on Fortune's 100 list.  They actually did the interesting calculations for you, but hypothetically if you wanted to know how all those salaries compared to the average (or mean) Fortune 100 CEO salary , you'd do something like this:
+
+&nbsp;   | A               | B                   | C 
+---------|-----------------|---------------------|------------------
+**1**    |Wal-Mart Stores  |  $23,150,000.00     |  `=B1/B101`
+**2**    |Target           |  $17,890,000.00     |
+**3**    |Walt Disney      |  $31,630,000.00     | 
+**4**    |Honeywell        |  $32,860,000.00     | 
+**5**    |McDonald's       |   $9,550,000.00     | 
+...      |
+**101**  |Median           | `=AVERAGE(B1:B100)` |
+
+But if you pull that formula down to populate other cells, it will auto increment, and you'll see `=B2/B102` and `=B3/B103` when what you really want is to keep your denominator constant. So you use `$` to prevent it from incrementing: `=B1/B$101` and you'll get something more like this when you paste the formula:
+
+&nbsp;   | A               | B                   | C 
+---------|-----------------|---------------------|------------------
+**1**    |Wal-Mart Stores  |  $23,150,000.00     | `=B1/B$101`
+**2**    |Target           |  $17,890,000.00     | `=B2/B$101`
+**3**    |Walt Disney      |  $31,630,000.00     | `=B3/B$101`
+**4**    |Honeywell        |  $32,860,000.00     | `=B4/B$101`
+**5**    |McDonald's       |   $9,550,000.00     | `=B5/B$101`
+...      |
+**101**  |_Median_         | `=AVERAGE(B1:B100)` |
+
+_Tinker!_ Figure out what happens when you drag a formula to the right instead of down.
+
+### Splitting and combining cells
+Data comes in all kinds of shapes and forms, and you often need to reshape it. OpenRefine is handy for that sometimes, but you can do a lot of reshaping right inside Excel. Let's say I have a list that looks something like this:
+
+> Bartlett, Sarah – Professor; Director, Urban Reporting
+> Beinart, Peter – Associate Professor, National Political Reporting, Opinion Writing
+> Glenn, Adam – Associate Professor, Interactive
+> Gray, Barbara – Distinguished Lecturer, Interim Chief Librarian
+
+And I want it to look a little more like this:
+
+> Sarah Bartlett (Professor)
+> Peter Beinart (Associate Professor)
+> Adam Glenn (Associate Professor)
+> Barbara Gray (Distinguished Lecturer)
+
+The first thing I want is to get first name, last name and title in their own columns. I can do that in a few different ways. The most obvious is `Text to Columns...`:
+
+`Data > Text to Columns...` will allow you to split any data by any delimiter, more or less. So I can use `–` as my first delimiter, save that, and then add a column and do it again on the names column using `,` as the delimiter. If that sounds confusing, try it (Do read the dialogs as you get to them. Don't just click willy-nilly and wonder why you don't understand!).
+
+I should have something that looks a bit like this now:
+
+&nbsp; | A        | B     | C 
+-------|----------|-------|---------------
+**1**  | Bartlett | Sarah | Professor
+**2**  | Beinart  | Peter | Associate Professor
+
+
+Then, I want to string together the cells in the new order. I'm going to use a combination of strings and cell references to do that. A string is any characters, strung together. 
+
+    =CONCATENATE(B1," ",A1," (",C1,")")
+
+My strings are ` ` (a blank space), ` (` and `)` -- note the spaces. A1 is a last name, B1 is a first name, C1 is a title. So if I want `"first name" space "last name"` I need to put B1 first, then a literal space (in quotes) and then A1. 
+
+If I'm happy with that, I can select the remaining cells that I'd like to apply the same formula to and use `Edit > Fill > Down` to extend the formula. 
+
+Other formulas that are handy for slicing and re-combining cells:
+`=find`,  `=right`, `=left`
