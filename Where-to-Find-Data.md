@@ -1,12 +1,20 @@
 ## Getting started:
 
-+ Historic prices for precious metals
++ Historic prices for precious metals 
+-- trade associations; stock exchange; the fed; London and NY exchanges; Google -- World Gold Council (think tanks) 
 + trends in end of life care
+-- cities DOH, NIH, HHS, Medicare, CDC, Hospice agencies, other reporting
+-- WHO, WB, NGOs, UN
 + locations of homeless facilities
+-- City Planning, Dept of Homeless Services, Think Tanks/advocates, Gotham Gazette
 + prison gangs (NYC? NYS? US?)
+-- Bureau of Justice Statistics, Amanda Aronczyk, NYPD/Police Departments, Gang injunctions, Non profits Vera Institute, 
 + campaign finance
+-- City Campaign Finance Board, State Board of Elections, Open Secrets, NIMSP, Pew, 
 + Palestinian youth employment
+-- ILO, UN, Palestinian Central Bureau of Statistics, Govt Agencies
 + food transportation
+-- USDA, Trade Groups, Center for Urban Pedagogy
 + concussions / head injuries
 
 ## More resources:
