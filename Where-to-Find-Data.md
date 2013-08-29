@@ -4,21 +4,28 @@ It isn't hyperbole: journalists today have access to more data than ever before.
 In class this week we brainstormed some good sources for a range of topics: 
 
 + Historic prices for precious metals 
-* * Who should have it: [London](http://www.londonstockexchange.com/home/homepage.htm) and [NY](https://nyse.nyx.com/) exchanges; [Federal Reserve](http://www.federalreserve.gov/econresdata/default.htm) or the [New York Fed](http://www.newyorkfed.org/research/data_indicators/index.html)
-* * Google it: There's a [World Gold Council](http://www.gold.org/) 
+     - Who should have it: [London](http://www.londonstockexchange.com/home/homepage.htm) and [NY](https://nyse.nyx.com/) exchanges; [Federal Reserve](http://www.federalreserve.gov/econresdata/default.htm) or the [New York Fed](http://www.newyorkfed.org/research/data_indicators/index.html)
+     - Google it: There's a [World Gold Council](http://www.gold.org/) 
 + trends in end of life care
-* * local health departments, National Institutes of Health, [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html), CDC, Hospice agencies, other reporting, World Health Organization, World Bank, NGOs, UN
-+ locations of homeless facilities
--- City Planning, Dept of Homeless Services, Think Tanks/advocates, Gotham Gazette
-+ prison gangs (NYC? NYS? US?)
+     - Who might have it: 
+         - state and local health departments, 
+         - [National Institutes of Health](http://grants.nih.gov/grants/policy/data_sharing/data_sharing_resources.htm), [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html), [CDC](http://www.cdc.gov/datastatistics/)
+         - World Health Organization, World Bank, NGOs, UN
+         - Hospice agencies, other reporting, 
++ homeless facility siting
+    - City Planning, Dept of Homeless Services
+    - Think Tanks/advocates (Coalition for the Homeless)
+    - Gotham Gazette reports
++ prison gangs 
 -- Bureau of Justice Statistics, Amanda Aronczyk, NYPD/Police Departments, Gang injunctions, Non profits Vera Institute, 
 + campaign finance
--- City Campaign Finance Board, State Board of Elections, Open Secrets, NIMSP, Pew, 
+    - City Campaign Finance Board, State Board of Elections, Open Secrets, NIMSP, Pew, 
 + Palestinian youth employment
--- ILO, UN, Palestinian Central Bureau of Statistics, Govt Agencies
+    - ILO, UN, Palestinian Central Bureau of Statistics, Govt Agencies
 + food transportation
--- USDA, Trade Groups, Center for Urban Pedagogy
+    - USDA, trade groups, Center for Urban Pedagogy
 + concussions / head injuries
+    - [CDC](http://www.cdc.gov/traumaticbraininjury/statistics.html), NIH
 
 ## New York City data
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
@@ -51,6 +58,8 @@ Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is i
 + Look for think tanks and aid organizations that specialize in the issue you're interested in.
 + Ask a [librarian](http://www.journalism.cuny.edu/research-center/)
 
+## Jump in!
+This page is a wiki. All you need is a Github account and you can add to it!
 
  [4]: http://smartgunlaws.org/
  [5]: http://www.ncsl.org/
