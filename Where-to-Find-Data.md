@@ -1,17 +1,13 @@
-## Know your sources
-It is up to you to know where your sources are coming from. You can roughly guess who is behind NRA Institute for Legislative Action, but what about Law Center to Prevent Gun Violence? Don't assume that a think tank is reliable just because it kind of feels professional. 
-
-It is also up to you to know where your data is coming from. Did the organization hire a research firm to conduct a comprehensive study? Or did they post a little box on their website asking visitors how they feel? Be skeptical: an advocate (or government agency) insisting that these numbers mean something doesn't make it so. 
- 
-
+It isn't hyperbole: journalists today have access to more data than ever before. And we have better tools available to digest and display that data. So where can you look for reliable data?
 
 ## Getting started:
+In class this week we brainstormed some good sources for a range of topics: 
 
 + Historic prices for precious metals 
--- trade associations; stock exchange; the fed; London and NY exchanges; Google -- World Gold Council (think tanks) 
+* * Who should have it: [London](http://www.londonstockexchange.com/home/homepage.htm) and [NY](https://nyse.nyx.com/) exchanges; [Federal Reserve](http://www.federalreserve.gov/econresdata/default.htm) or the [New York Fed](http://www.newyorkfed.org/research/data_indicators/index.html)
+* * Google it: There's a [World Gold Council](http://www.gold.org/) 
 + trends in end of life care
--- cities DOH, NIH, HHS, Medicare, CDC, Hospice agencies, other reporting
--- WHO, WB, NGOs, UN
+* * local health departments, National Institutes of Health, [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html), CDC, Hospice agencies, other reporting, World Health Organization, World Bank, NGOs, UN
 + locations of homeless facilities
 -- City Planning, Dept of Homeless Services, Think Tanks/advocates, Gotham Gazette
 + prison gangs (NYC? NYS? US?)
@@ -27,6 +23,7 @@ It is also up to you to know where your data is coming from. Did the organizatio
 ## New York City data
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
++ Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
 
 ## Immigration Resources
 + [TRAC][8] 
@@ -40,12 +37,20 @@ Spring 2013 we focused the first few weeks on data around guns and gun deaths, a
 + [Brady Campaign to Prevent Gun Violence][10] 
 
 ## More resources:
-
 CUNY Journalism's Research Center publishes [excellent research guides](http://researchcenter.journalism.cuny.edu/research-guides/)
 
 The [Knight Center for Journalism in the Americas is offering an online course](http://open.journalismcourses.org/) on data journalism this fall, and students there have been assembling a long list of datasets: https://datajmoocreading.hackpad.com/Datasets-EL3czksysiB
 
 Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is interesting, but you'll want to make sure you understand the provenance of any material you find there. 
+
+### Strategies that work pretty well:
++ Google it. That's never a bad place to start and it only takes a second. 
++ Figure out who _should_ have the data? Who _might_ have it? Is this information only the NYPD or the IRS can collect? The Departments of City Planning, Buildings, Housing, Finance and Taxation all keep tabs on who owns property in New York City, where that property is located and what it can be used for. If you know who ought to have the numbers you're looking for, you can start your search by asking them. 
++ Look at recent reporting about the subject. Who has been releasing reports? Who has been cited in stories? Go ask them for data, or ask them for help finding it. 
++ [Wikipedia](http://en.wikipedia.org/wiki/Main_Page) is a fantastic resource. Don't be afraid of it. Most information there comes with a citation -- don't take some Wikipedia author's word for it, but do look at the source they cited and confirm that the numbers are there.  
++ Look for think tanks and aid organizations that specialize in the issue you're interested in.
++ Ask a [librarian](http://www.journalism.cuny.edu/research-center/)
+
 
  [4]: http://smartgunlaws.org/
  [5]: http://www.ncsl.org/
