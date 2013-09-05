@@ -32,6 +32,11 @@ In class this week we brainstormed some good sources for a range of topics:
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
 + Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
 
+## Veterans Affairs
++ Center for Investigative Reporting maintains an extensive database of [VA backlog data](https://github.com/cirlabs/va-data-dashboard#csv-data)
+## Labor
+
+
 ## Immigration Resources
 + [TRAC][8] 
 
