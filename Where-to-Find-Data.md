@@ -32,8 +32,13 @@ In class this week we brainstormed some good sources for a range of topics:
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
 + Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
 
+## State level data
++ Search Systems maintains a database of available [public records by US states and Canadian provinces](http://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State). The site itself is vague about who runs it -- it is [registered to a Tim Kostner of CA](http://www.whois.com/whois/searchsystems.net). Use your judgement!
+
+
 ## Veterans Affairs
 + Center for Investigative Reporting maintains an extensive database of [VA backlog data](https://github.com/cirlabs/va-data-dashboard#csv-data)
+
 ## Labor
 
 
@@ -55,11 +60,18 @@ The [Knight Center for Journalism in the Americas is offering an online course](
 
 Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is interesting, but you'll want to make sure you understand the provenance of any material you find there. 
 
-### Strategies that work pretty well:
-+ Google it. That's never a bad place to start and it only takes a second. 
+# Strategies that work pretty well:
+## Know your rights
+[Reporters Committee for Freedom of the Press](http://www.rcfp.org) has lots of information on US laws.
+The Global Investigative Journalism Network maintains a list of [laws around the world]().
+
+## Search Strategies
+
++ Google it. That's never a bad place to start and it only takes a second. With [advance searches](http://www.google.com/advanced_search) you can limit your search by file type or URL.
 + Figure out who _should_ have the data? Who _might_ have it? Is this information only the NYPD or the IRS can collect? The Departments of City Planning, Buildings, Housing, Finance and Taxation all keep tabs on who owns property in New York City, where that property is located and what it can be used for. If you know who ought to have the numbers you're looking for, you can start your search by asking them. 
 + Look at recent reporting about the subject. Who has been releasing reports? Who has been cited in stories? Go ask them for data, or ask them for help finding it. 
 + [Wikipedia](http://en.wikipedia.org/wiki/Main_Page) is a fantastic resource. Don't be afraid of it. Most information there comes with a citation -- don't take some Wikipedia author's word for it, but do look at the source they cited and confirm that the numbers are there.  
++ [Corporation Wiki](http://www.corporationwiki.com) aggregates public records related to US corporations. They're more than a little vague about who is behind the site, but it is [registered to](http://www.whois.com/whois/corporationwiki.com) one Michael Prince of Sagewire Research LLC. As with Wikipedia, this is not the final say, but a good place to start.
 + Look for think tanks and aid organizations that specialize in the issue you're interested in.
 + Ask a [librarian](http://www.journalism.cuny.edu/research-center/)
 
