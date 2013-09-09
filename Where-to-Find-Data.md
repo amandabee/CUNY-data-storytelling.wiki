@@ -27,25 +27,37 @@ In class this week we brainstormed some good sources for a range of topics:
 + concussions / head injuries
     - [CDC](http://www.cdc.gov/traumaticbraininjury/statistics.html), NIH
 
-## New York City data
+### New York City data
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
 + Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
 
-## State level data
+### State level data
 + Search Systems maintains a database of available [public records by US states and Canadian provinces](http://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State). The site itself is vague about who runs it -- it is [registered to a Tim Kostner of CA](http://www.whois.com/whois/searchsystems.net). Use your judgement!
 
+### Courts
++ [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
 
-## Veterans Affairs
+### Veterans Affairs
 + Center for Investigative Reporting maintains an extensive database of [VA backlog data](https://github.com/cirlabs/va-data-dashboard#csv-data)
 
-## Labor
+### Corporate Research, Labor Records
++ [Hoovers](http://www.hoovers.com)
++ [Investigative Dashboard] (http://www.investigativedashboard.org)
++ [Securities and Exchange Commission](http://www.sec.gov/edgar.shtml)
++ [OSHA](https://www.osha.gov/pls/imis/establishment.html)
++ [Corporation Wiki](http://www.corporationwiki.com) aggregates public records related to US corporations. They're more than a little vague about who is behind the site, but it is [registered to](http://www.whois.com/whois/corporationwiki.com) one Michael Prince of Sagewire Research LLC. As with Wikipedia, this is not the final say, but a good place to start.
 
-
-## Immigration Resources
+### Immigration Resources
 + [TRAC][8] 
 
-## Gun Data
+### Weather, Disasters and the Environment
++ IRE's tips for [covering Superstorm Sandy](http://ire.org/resource-center/hurricane-sandy/) are full of great resources
++ [Weather Underground](http://www.wunderground.com/tropical/)
++ [Earthquakes](http://earthquake.usgs.gov/earthquakes/)
++ [International Red Cross](http://www.icrc.org/eng)
+
+### Gun Data
 Spring 2013 we focused the first few weeks on data around guns and gun deaths, and came up with some great resources. 
 
 + [The Law Center to Prevent Gun Violence][4]
@@ -71,9 +83,16 @@ The Global Investigative Journalism Network maintains a list of [laws around the
 + Figure out who _should_ have the data? Who _might_ have it? Is this information only the NYPD or the IRS can collect? The Departments of City Planning, Buildings, Housing, Finance and Taxation all keep tabs on who owns property in New York City, where that property is located and what it can be used for. If you know who ought to have the numbers you're looking for, you can start your search by asking them. 
 + Look at recent reporting about the subject. Who has been releasing reports? Who has been cited in stories? Go ask them for data, or ask them for help finding it. 
 + [Wikipedia](http://en.wikipedia.org/wiki/Main_Page) is a fantastic resource. Don't be afraid of it. Most information there comes with a citation -- don't take some Wikipedia author's word for it, but do look at the source they cited and confirm that the numbers are there.  
-+ [Corporation Wiki](http://www.corporationwiki.com) aggregates public records related to US corporations. They're more than a little vague about who is behind the site, but it is [registered to](http://www.whois.com/whois/corporationwiki.com) one Michael Prince of Sagewire Research LLC. As with Wikipedia, this is not the final say, but a good place to start.
 + Look for think tanks and aid organizations that specialize in the issue you're interested in.
 + Ask a [librarian](http://www.journalism.cuny.edu/research-center/)
+
+## Phone Books
+Not really data sources but still, this is a nice round up from Sisi Wei:
+http://www.whitepages.com (US)
+http://www.infobel.com/en/world/
+http://www.numberway.com/‎
+http://www.wayp.com/‎
+
 
 ## Jump in!
 This page is a wiki. All you need is a Github account and you can add to it!
