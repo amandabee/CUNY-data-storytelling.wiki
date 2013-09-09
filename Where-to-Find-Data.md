@@ -26,6 +26,7 @@ In class this week we brainstormed some good sources for a range of topics:
     - USDA, trade groups, Center for Urban Pedagogy
 + concussions / head injuries
     - [CDC](http://www.cdc.gov/traumaticbraininjury/statistics.html), NIH
+    - youth sports organizations, adult sports organizations, specialized head injury think tanks; veterans organizations (TBIs are a major issue among returning Afghanistan and Iraq veterans)
 
 ### New York City data
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
@@ -39,6 +40,13 @@ In class this week we brainstormed some good sources for a range of topics:
 [US Census](http://www.cenus.gov)
 [United Nations databases](http://data.un.org)
 [International census data](http://www.census.gov/population/international/links/stat_int.html)
+
+### Health Information
++ OSHA maintains records on workplace injuries and fatalities
++ [National Institutes of Health](http://grants.nih.gov/grants/policy/data_sharing/data_sharing_resources.htm)
++ [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html)
++ [CDC](http://www.cdc.gov/datastatistics/)
+- World Health Organization, World Bank, NGOs, UN
 
 ### Courts
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
