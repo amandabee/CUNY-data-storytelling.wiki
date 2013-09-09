@@ -35,6 +35,11 @@ In class this week we brainstormed some good sources for a range of topics:
 ### State level data
 + Search Systems maintains a database of available [public records by US states and Canadian provinces](http://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State). The site itself is vague about who runs it -- it is [registered to a Tim Kostner of CA](http://www.whois.com/whois/searchsystems.net). Use your judgement!
 
+### Demographics
+[US Census](http://www.cenus.gov)
+[United Nations databases](http://data.un.org)
+[International census data](http://www.census.gov/population/international/links/stat_int.html)
+
 ### Courts
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
 
