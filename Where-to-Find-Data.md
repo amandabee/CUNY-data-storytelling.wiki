@@ -42,7 +42,8 @@ In class this week we brainstormed some good sources for a range of topics:
 [International census data](http://www.census.gov/population/international/links/stat_int.html)
 
 ### Health Information
-+ OSHA maintains records on workplace injuries and fatalities
++ [OSHA](https://www.osha.gov/oshstats/index.html)
++ [Bureau of Labor Statistics](http://bls.gov/data/) maintains data on workplace injuries and fatalities
 + [National Institutes of Health](http://grants.nih.gov/grants/policy/data_sharing/data_sharing_resources.htm)
 + [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html)
 + [CDC](http://www.cdc.gov/datastatistics/)
@@ -59,6 +60,7 @@ In class this week we brainstormed some good sources for a range of topics:
 + [Investigative Dashboard] (http://www.investigativedashboard.org)
 + [Securities and Exchange Commission](http://www.sec.gov/edgar.shtml)
 + [OSHA](https://www.osha.gov/pls/imis/establishment.html)
++ [BLS](http://bls.gov/data/)
 + [Corporation Wiki](http://www.corporationwiki.com) aggregates public records related to US corporations. They're more than a little vague about who is behind the site, but it is [registered to](http://www.whois.com/whois/corporationwiki.com) one Michael Prince of Sagewire Research LLC. As with Wikipedia, this is not the final say, but a good place to start.
 
 ### Immigration Resources
