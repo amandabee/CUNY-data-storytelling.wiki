@@ -28,6 +28,9 @@ In class this week we brainstormed some good sources for a range of topics:
     - [CDC](http://www.cdc.gov/traumaticbraininjury/statistics.html), NIH
     - youth sports organizations, adult sports organizations, specialized head injury think tanks; veterans organizations (TBIs are a major issue among returning Afghanistan and Iraq veterans)
 
+## A More Organized List
+This is a wiki -- all you need to contribute is a Github account -- so please feel free to chime in!
+
 ### New York City data
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
@@ -82,6 +85,8 @@ Spring 2013 we focused the first few weeks on data around guns and gun deaths, a
 
 ## More resources:
 CUNY Journalism's Research Center publishes [excellent research guides](http://researchcenter.journalism.cuny.edu/research-guides/)
+
+IRE maintains an impressive [collection of databases](http://www.ire.org/nicar/database-library/) most of which are not free of charge. 
 
 The [Knight Center for Journalism in the Americas is offering an online course](http://open.journalismcourses.org/) on data journalism this fall, and students there have been assembling a long list of datasets: https://datajmoocreading.hackpad.com/Datasets-EL3czksysiB
 
