@@ -1,5 +1,8 @@
 Every year, students ask for a guide to important Excel tips and tricks. The truth is that everyone has their own favorites, but ... we'll take a stab at assembling some here. Most of these tricks work just as well in LibreOffice Calc, which is my (Amanda's) preferred spreadsheet tool. 
 
+### Other Good Roundups
+Mary Jo Webster's Favorite Formulas ([PDF](http://extra.twincities.com/car/mj/ExcelClassHandout.pdf)) from NICAR 2011 
+
 Feel free to add your two cents:
 
 ### Ditching the Mouse
