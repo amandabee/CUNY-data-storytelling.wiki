@@ -1,4 +1,3 @@
-
 ## Know your rights
 [Reporters Committee for Freedom of the Press](http://www.rcfp.org) has lots of information on US laws.
 The Global Investigative Journalism Network maintains a list of [laws around the world]().
@@ -18,3 +17,10 @@ Not really data sources but still, this is a nice round up from Sisi Wei:
 * http://www.infobel.com/en/world/
 * http://www.numberway.com/‎
 * http://www.wayp.com/‎
+
+
+# See Also
+[Where to Find Data](Where-to-Find-Data) | [Where to Find Shapefiles](Where-to-Find-Shapefiles)
+
+## Jump in!
+This page is a wiki. All you need is a Github account and you can add to it!
