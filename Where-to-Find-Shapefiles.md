@@ -27,3 +27,10 @@ https://github.com/jweir/nyc-gov-data/blob/master/data/nyc_data_sets.markdown
 
 ## Finding lat longs:
 Advice on geocoding TK, but play with what happens when you right click in a Google map and select "What's Here"
+
+
+# See Also
+[Where to Find Data](Where-to-Find-Data) | [Search Strategies](Search-Strategies-that-work-pretty-well)
+
+## Jump in!
+This page is a wiki. All you need is a Github account and you can add to it!
