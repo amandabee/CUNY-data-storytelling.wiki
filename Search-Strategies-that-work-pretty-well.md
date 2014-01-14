@@ -1,5 +1,4 @@
 
-# Strategies that work pretty well:
 ## Know your rights
 [Reporters Committee for Freedom of the Press](http://www.rcfp.org) has lots of information on US laws.
 The Global Investigative Journalism Network maintains a list of [laws around the world]().
