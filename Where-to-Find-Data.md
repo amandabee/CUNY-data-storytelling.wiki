@@ -45,6 +45,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [Weather Underground](http://www.wunderground.com/tropical/)
 + [Earthquakes](http://earthquake.usgs.gov/earthquakes/)
 + [International Red Cross](http://www.icrc.org/eng)
++ NOAA maintains loads of historical [temperature data](http://www.nodc.noaa.gov/General/temperature.html) as well as [State of the Climate](http://www.ncdc.noaa.gov/sotc/), a collection of monthly summaries recapping climate-related occurrences on both a global and national scale.
 
 ### Gun Data
 Spring 2013 we focused the first few weeks on data around guns and gun deaths, and came up with some great resources. 
