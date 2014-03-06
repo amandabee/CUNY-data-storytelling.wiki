@@ -23,7 +23,7 @@ One more keyboard shortcut to commit to memory: `⌘z` or "undo" -- if you do so
 **4**    |Honeywell        |  $32,860,000.00     | 
 **5**    |McDonald's       |   $9,550,000.00     | 
 ...      |
-**101**  |Median           | `=AVERAGE(B1:B100)` |
+**101**  |Mean             | `=AVERAGE(B1:B100)` |
 
 But if you pull that formula down to populate other cells, it will auto increment, and you'll see `=B2/B102` and `=B3/B103` when what you really want is to keep your denominator constant. So you use `$` to prevent it from incrementing: `=B1/B$101` and you'll get something more like this when you paste the formula:
 
@@ -35,7 +35,7 @@ But if you pull that formula down to populate other cells, it will auto incremen
 **4**    |Honeywell        |  $32,860,000.00     | `=B4/B$101`
 **5**    |McDonald's       |   $9,550,000.00     | `=B5/B$101`
 ...      |
-**101**  |_Median_         | `=AVERAGE(B1:B100)` |
+**101**  |_Mean_           | `=AVERAGE(B1:B100)` |
 
 _Tinker!_ Figure out what happens when you drag a formula to the right instead of down.
 
