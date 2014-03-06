@@ -42,17 +42,17 @@ _Tinker!_ Figure out what happens when you drag a formula to the right instead o
 ### Splitting and combining cells
 Data comes in all kinds of shapes and forms, and you often need to reshape it. OpenRefine is handy for that sometimes, but you can do a lot of reshaping right inside Excel. Let's say I have a list that looks something like this:
 
-> Bartlett, Sarah – Professor; Director, Urban Reporting
-> Beinart, Peter – Associate Professor, National Political Reporting, Opinion Writing
-> Glenn, Adam – Associate Professor, Interactive
-> Gray, Barbara – Distinguished Lecturer, Interim Chief Librarian
+> Bartlett, Sarah – Professor; Director, Urban Reporting   
+> Beinart, Peter – Associate Professor, National Political Reporting, Opinion Writing   
+> Glenn, Adam – Associate Professor, Interactive   
+> Gray, Barbara – Distinguished Lecturer, Interim Chief Librarian   
 
 And I want it to look a little more like this:
 
-> Sarah Bartlett (Professor)
-> Peter Beinart (Associate Professor)
-> Adam Glenn (Associate Professor)
-> Barbara Gray (Distinguished Lecturer)
+> Sarah Bartlett (Professor)   
+> Peter Beinart (Associate Professor)   
+> Adam Glenn (Associate Professor)   
+> Barbara Gray (Distinguished Lecturer)   
 
 The first thing I want is to get first name, last name and title in their own columns. I can do that in a few different ways. The most obvious is `Text to Columns...`:
 
