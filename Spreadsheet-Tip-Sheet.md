@@ -1,4 +1,4 @@
-Every year, students ask for a guide to important Excel tips and tricks. The truth is that everyone has their own favorites, but ... we'll take a stab at assembling some here. Most of these tricks work just as well in LibreOffice Calc, which is my (Amanda's) preferred spreadsheet tool. 
+Every year, students ask for a guide to important spreadsheet tips and tricks. The truth is that everyone has their own favorites, but ... we'll take a stab at assembling some here. Most of these tricks work just as well in [LibreOffice](https://www.libreoffice.org) Calc, which is my (Amanda's) preferred spreadsheet tool. 
 
 ### Other Good Roundups
 Mary Jo Webster's Favorite Formulas ([PDF](http://extra.twincities.com/car/mj/ExcelClassHandout.pdf)) from NICAR 2011 
@@ -10,8 +10,17 @@ The best way to get faster at using Excel is to quit using the mouse for basic o
 
 One more keyboard shortcut to commit to memory: `⌘z` or "undo" -- if you do something wonky and you aren't even sure what the heck you just did, `⌘z`.
 
+## Text to Columns
 
-### Cell references
+Try downloading Google's <a href="http://www.google.org/flutrends/data.txt">data</a> on <a href="http://www.google.org/flutrends/about/how.html">flu related searches</a>. Use `data > text to columns ...` to <a href="http://support.microsoft.com/kb/214261">break the text block into columns</a>, and use some <a href="http://office.microsoft.com/en-us/excel-help/overview-of-formulas-HA102748997.aspx?CTT=1">Excel formulas</a> to find `=MAX()` values. 
+
+## Filtering and Transposing
+
+Use the <a href="https://help.libreoffice.org/Calc/Applying_AutoFilter">auto filter</a> button to set up filters that let you sort data by a single column. 
+
+Use `paste special > transpose` to shift <a href="https://help.libreoffice.org/Calc/Rotating_Tables_Transposing">rows into columns</a>. 
+
+## Cell references
 
 [Payscale prepared a list](http://www.payscale.com/data-packages/ceo-income/fortune-100) of CEO Salaries and median employee pay for the companies on Fortune's 100 list.  They actually did the interesting calculations for you, but hypothetically if you wanted to know how all those salaries compared to the average (or mean) Fortune 100 CEO salary , you'd do something like this:
 
