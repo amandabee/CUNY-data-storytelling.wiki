@@ -11,9 +11,10 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + Search Systems maintains a database of available [public records by US states and Canadian provinces](http://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State). The site itself is vague about who runs it -- it is [registered to a Tim Kostner of CA](http://www.whois.com/whois/searchsystems.net). Use your judgement!
 
 ### Demographics
-[US Census](http://www.cenus.gov)
-[United Nations databases](http://data.un.org)
-[International census data](http://www.census.gov/population/international/links/stat_int.html)
++ [US Census](http://www.cenus.gov)
++ [United Nations databases](http://data.un.org)
++ [International census data](http://www.census.gov/population/international/links/stat_int.html)
++ [General Social Survey](http://www3.norc.org/GSS+Website/)
 
 ### Health Information
 + [OSHA](https://www.osha.gov/oshstats/index.html)
@@ -27,6 +28,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
 
 ### Veterans Affairs
+
 + Center for Investigative Reporting maintains an extensive database of [VA backlog data](https://github.com/cirlabs/va-data-dashboard#csv-data)
 
 ### Corporate Research, Labor Records
