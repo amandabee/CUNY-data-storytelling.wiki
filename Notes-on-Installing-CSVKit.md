@@ -15,7 +15,7 @@ So here are some good options:
 
  These:
 
-    [install]
+    `[install]`
     install_lib = ~/Library/Python/$py_version_short/site-packages
     install_scripts = ~/Library/Python/bin
  
