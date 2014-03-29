@@ -11,11 +11,12 @@ So here are some good options:
 
 2. Alternatively, you can install `pip` with `easy_install` (using `sudo easy_install pip`) and then install CSVkit with `sudo pip install csvkit`. Choosing this option won't mean you can't install Homebrew later. 
 
-4. If you don't have admin privileges on your computer you'll have a hard time following the instructions that come with most software. You can still install Python modules and plenty else without admin privileges. You just need to follow a few instructions. Your first step is to [tell Python where to install packages](http://peak.telecommunity.com/DevCenter/EasyInstall#mac-os-x-user-installation) so it doesn't try to put them in a system directory. In a text editor (like TextWrangler, create a new file with the following contents:
+4. If you don't have admin privileges on your computer you'll have a hard time following the instructions that come with most software. You can still install Python modules and plenty else without admin privileges. You just need to follow a few instructions. Your first step is to [tell Python where to install packages](http://peak.telecommunity.com/DevCenter/EasyInstall#mac-os-x-user-installation) so it doesn't try to put them in a system directory. In a text editor (like TextWrangler), create a new file with the following contents:
 
-    [install]
-    install_lib = ~/Library/Python/$py_version_short/site-packages
-    install_scripts = ~/Library/Python/bin
+`[install]`
+
+     `install_lib = ~/Library/Python/$py_version_short/site-packages`
+     `install_scripts = ~/Library/Python/bin`
  
 Save it in your home directory with the name `.pydistutils.cfg` (the dot at the beginning matters). If you already have a file called `.pydistutils.cfg`, edit it and add those lines to it. You can confirm that you put it in the right place by doing `cat ~/.pydistutils.cfg` -- that should spit back exactly what you put into the file. If it says file not found, you didn't put it in your home directory. 
 
