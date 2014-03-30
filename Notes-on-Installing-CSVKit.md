@@ -13,9 +13,8 @@ So here are some good options:
 
 4. If you don't have admin privileges on your computer you'll have a hard time following the instructions that come with most software. You can still install Python modules and plenty else without admin privileges. You just need to follow a few instructions. Your first step is to [tell Python where to install packages](http://peak.telecommunity.com/DevCenter/EasyInstall#mac-os-x-user-installation) so it doesn't try to put them in a system directory. In a text editor (like TextWrangler), create a new file with the following contents:
 
- These:
-
     `[install]`
+
     install_lib = ~/Library/Python/$py_version_short/site-packages
     install_scripts = ~/Library/Python/bin
  
