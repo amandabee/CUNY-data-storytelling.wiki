@@ -95,9 +95,29 @@ But most automated tools that can look up lat/long points from addresses expect 
 
 Explore! See if you can identify the quoted strings in that formula: what are they adding? What happens if you take them out? Do spaces after the comma make a difference? `=CONCATENATE(A1, B1,C1,D1)` 
 
-
+#### More Handy Slicing Formulas
 Other formulas that are handy for slicing and re-combining cells:
 `=find`,  `=right`, `=left`
+
+Say you have a column of "borocd" values -- lots of NYC data includes exactly that. 101, 102, 103 are t he first, second and third community districts respectively in Boro 1 (Manhattan, usually). If you think of these as strings instead of numbers, it is easy to see how you want the 1 leftmost string (the boro) in one column and the two rightmost strings (the CD) in another. The formula is quite straightforward:
+
+|  A  | B            | C           |
+|-----|--------------|-------------|
+| 101 |`=RIGHT(A1,2)`|`=LEFT(A1,1)`|
+| 201 | 01           | 2           |
+| 301 | 01           | 3           |
+| 401 | 01           | 4           |
+| 102 | 02           | 1           |
+| 102 | 02           | 1           |
+| 202 | 02           | 2           |
+| 302 | 02           | 3           |
+| 402 | 02           | 4           |
+| 103 | 03           | 1           |
+| 103 | 03           | 1           |
+| 203 | 03           | 2           |
+| 303 | 03           | 3           |
+
+Try it out. 
 
 ### Pivot Tables
 Far and away the most confusing and powerful feature of any spreadsheet program is the Pivot Table. A pivot table lets you reshape rows and columns. (coming soon!)
