@@ -57,6 +57,10 @@ Spring 2013 we focused the first few weeks on data around guns and gun deaths, a
 + [National Conference of State Legislatures][5] 
 + [Brady Campaign to Prevent Gun Violence][10] 
 
+### Education Data 
++ <https://reportcards.nysed.gov/databasedownload.php>
++ US Department of Education collects data annually from state education departments and combines it into their [Common Core of Data](https://nces.ed.gov/ccd/) and SPLC has [good context](http://www.splc.org/wordpress/?p=6158)
+
 ## More resources:
 CUNY Journalism's Research Center publishes [excellent research guides](http://researchcenter.journalism.cuny.edu/research-guides/)
 
