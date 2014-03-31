@@ -24,6 +24,24 @@ You can run that query in CartoDB to see it in action. It does exactly what `=RI
 
 If you get an error, make sure that `borocd` is a string column. If it isn't, you'll have to "recast" it in the query: 
 
+    UPDATE {table_name} SET boro = LEFT(borocd::text,1)
+
+The `::` is a CAST operator. It's the same as saying:
+
+    UPDATE {table_name} SET boro = LEFT(CAST(borocd AS text),1)
+
+[Recast](http://en.wiktionary.org/wiki/recast) isn't a word we use often in common speech, but it just means *To reproduce in a new form,* or, as a noun, *An utterance translated into another grammatical form.* So we're taking one form (a number) and translating it to another form (text). If you think about it, it makes perfect sense: first, recast `borocd` as text. Then take the leftmost one character it and use that to fill `boro`. 
+
+We can even stack queries up:
+
+    UPDATE {table_name} SET boro = LEFT(CAST(borocd AS text),1), cd = RIGHT(CAST(borocd AS text), 2)
+
+## Mastering the `WHERE` clause
+
+If you're trying to make your data readable, you probably want something more useful than 1, 2, 3, 4, 5 for your borough names. So try to figure out what this query is doing and then make sure it is what you want:
+
+    UPDATE {table_name} SET boro = 'Manhattan' WHERE boro = '1'
+
 # Reading Error Messages
 Postgres and MySQL do a really good job of telling you what went wrong when a query fails. Sometimes, however, they're a bit cryptic in their explanations if you're not used to their language. 
 
