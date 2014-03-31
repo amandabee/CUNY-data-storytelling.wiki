@@ -109,13 +109,6 @@ Say you have a column of "borocd" values -- lots of NYC data includes exactly th
 | 401 | 01           | 4           |
 | 102 | 02           | 1           |
 | 102 | 02           | 1           |
-| 202 | 02           | 2           |
-| 302 | 02           | 3           |
-| 402 | 02           | 4           |
-| 103 | 03           | 1           |
-| 103 | 03           | 1           |
-| 203 | 03           | 2           |
-| 303 | 03           | 3           |
 
 Try it out. 
 
