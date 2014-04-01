@@ -1,4 +1,4 @@
-Once you've [installed CSVkit](Tutorial:-Installing-CSVKit) you probably want to use it. I already wrote up [one walk through](https://github.com/amandabee/cunyjdata/blob/master/lecture%20notes/csvkit.md) that drills down into MapPluto. Here's another:
+Once you've [installed CSVkit](./Tutorial:-Installing-CSVKit) you probably want to use it. I already wrote up [one walk through](https://github.com/amandabee/cunyjdata/blob/master/lecture%20notes/csvkit.md) that drills down into MapPluto. Here's another:
 
 The [NYC DOB publishes](http://www.nyc.gov/html/dob/html/codes_and_reference_materials/foilmonthly.shtml#complaint) regular updates on complaints they've handled. The data on their site is pure PDF, but the [city's data portal](https://nycopendata.socrata.com/Housing-Development/DOB-Complaints-Received/eabe-havv?) has the data as a CSV. Go ahead and download it. I did.
 
