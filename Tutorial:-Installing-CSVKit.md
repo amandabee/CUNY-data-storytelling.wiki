@@ -33,4 +33,7 @@ Then do `easy_install csvkit` and you should be able to install it just fine. Yo
 
 And then at the terminal, type `source .bashrc` -- then (Finally!) try running `which csvcut` and you should see that it is installed at `User/{your name}/Library/Python/bin` 
 
-Notes for me to work in later at: http://apple.stackexchange.com/questions/119711/why-mac-os-x-dont-source-bashrc
+
+If you find that CSVkit isn't in your path next time you open Terminal.app, you probably need to open your Preferences and tell Terminal that "Shells open with: Command" where the command is probably `/bin/bash`. 
+
+Why? [It's complicated](http://apple.stackexchange.com/questions/119711/why-mac-os-x-dont-source-bashrc)
