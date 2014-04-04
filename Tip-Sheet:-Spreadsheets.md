@@ -1,9 +1,16 @@
 Every year, students ask for a guide to important spreadsheet tips and tricks. The truth is that everyone has their own favorites, but ... we'll take a stab at assembling some here. Most of these tricks work just as well in [LibreOffice Calc](http://www.libreoffice.org/), which is my (Amanda's) preferred spreadsheet tool. 
 
 ### Other Good Roundups
+
 Mary Jo Webster's Favorite Formulas ([PDF](http://extra.twincities.com/car/mj/ExcelClassHandout.pdf)) from NICAR 2011, my own writeup of [=SUMPRODUCT](http://velociraptor.info/notes/?p=1163), an utterly unintuitive tool for counting rows that match two criteria. 
 
-Feel free to add your two cents:
+##Feel free to add your two cents:
+
+### A Function For Everything
+Want to know what the mortgage payment on a 30 year, 4.5% loan of $365,291 is? There's a [function for that](https://help.libreoffice.org/Calc/Financial_Functions_Part_One). It's `=PMT(Rate, NPer, PV,FV)` -- or `PMT(0.045/12,30*12,365291,0)`. There are calculators for dang near everything. If you find yourself saying "I wonder if there's a function that will..." go look! Tell you the name of the month that a particular date is in? Yes. The day of the week of a date? Yes. How much interest you've paid on that mortgage after five years? Yes. 
+
+LibreOffice's function reference is much clearer than Excel's and the functions are very close. So check out either documentation if you're looking for a function but not sure it exists.    
+[LibreOffice Function Reference](https://help.libreoffice.org/Calc/Functions_by_Category ) | [Excel Function Reference](http://office.microsoft.com/en-us/excel-help/excel-functions-by-category-HP005204211.aspx)
 
 ### Ditching the Mouse
 The best way to get faster at using Excel is to quit using the mouse for basic operations like Save, Copy and Paste. If you don't already compulsively hit `⌘s` every time you stop to think, start doing that now. And start using `⌘x` to cut, `⌘c` to copy, and `⌘v`to paste. 
