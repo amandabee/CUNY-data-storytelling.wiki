@@ -8,3 +8,13 @@ This is a rough round up of options. I'll be expanding it as I have a chance to 
 R's ggplot package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. 
+
+## R
+R is incredible (and if you're thinking of digging into it, get RStudio!)
+
+## Data Science Toolkit
+If you've never installed a Python package before, take a look at my [CSVkit installation instructions|Tutorial: Installing CSVKit]. If you've never even used the command line, start with [Zed Shaw's tutorial](http://cli.learncodethehardway.org/book/)
+
+I don't have root on my computer, so here's what I did:
+ 
+    pip install --user dstk
