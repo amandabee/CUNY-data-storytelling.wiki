@@ -7,10 +7,12 @@ This is a rough round up of options. I'll be expanding it as I have a chance to 
 ## Promising rumors
 R's ggplot package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
 
-The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. 
+The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended. 
+
+Texas A&M has a [free service](http://geoservices.tamu.edu/Services/Geocode/), but I haven't tried it yet. 
 
 ## R
-R is incredible (and if you're thinking of digging into it, get RStudio!)
+R is incredible (and if you're thinking of digging into it, get RStudio!), so I'll take a stab at the ggplot solution and let you know how it goes. 
 
 ## Data Science Toolkit
 If you've never installed a Python package before, take a look at my [CSVkit installation instructions|Tutorial: Installing CSVKit]. If you've never even used the command line, start with [Zed Shaw's tutorial](http://cli.learncodethehardway.org/book/)
