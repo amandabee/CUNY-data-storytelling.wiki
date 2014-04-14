@@ -9,7 +9,9 @@ R's ggplot package [does geocoding](https://stackoverflow.com/questions/18456075
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended. 
 
-Texas A&M has a [free service](http://geoservices.tamu.edu/Services/Geocode/), but I haven't tried it yet. 
+Texas A&M has a [free service](http://geoservices.tamu.edu/Services/Geocode/), but I haven't tried it yet.
+
+Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that he uses.  
 
 ## R
 R is incredible (and if you're thinking of digging into it, get RStudio!), so I'll take a stab at the ggplot solution and let you know how it goes. 
