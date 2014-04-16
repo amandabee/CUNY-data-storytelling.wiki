@@ -5,7 +5,7 @@ If you're using CartoDB to map points (rather than shapes), you're guaranteed to
 This is a rough round up of options. I'll be expanding it as I have a chance to test them out.
 
 ## Promising rumors
-R's ggplot package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
+R's ~~ggplot~~ ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended. 
 
