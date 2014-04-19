@@ -28,6 +28,17 @@ https://github.com/jweir/nyc-gov-data/blob/master/data/nyc_data_sets.markdown
 ## Finding lat longs:
 Play with what happens when you right click in a Google map and select "What's Here" and ... there's a whole [Geocoding Tip Sheet](./Tip-Sheet:-Geocoding) on this wiki.
 
+# Using Shape Files
+In CartoDB, you have to use some SQL to join a data table to a table with polygons in it. 
+
+Here's one example of my query. I have two tables, one called `births2010` and the other `nycd` -- the latter is my shapefile. Both have a column called `borocd` (in `births_by_cd` I used `=CONCATENATE()` to make that column out of two columns, one with the boro code, the other with the district 
+number.
+
+    UPDATE births2010
+    SET the_geom =  nycd.the_geom
+    FROM nycd
+    WHERE nycd.borocd = births2010.borocd
+
 
 # See Also
 [Where to Find Data](Where-to-Find-Data) | [Search Strategies](Search-Strategies-that-work-pretty-well)
