@@ -26,7 +26,7 @@ http://digitaltutorials.jrn.columbia.edu/?p=1217
 https://github.com/jweir/nyc-gov-data/blob/master/data/nyc_data_sets.markdown
 
 ## Finding lat longs:
-Advice on geocoding TK, but play with what happens when you right click in a Google map and select "What's Here"
+Play with what happens when you right click in a Google map and select "What's Here" and ... there's a whole [Geocoding Tip Sheet](./Tip-Sheet:-Geocoding) on this wiki.
 
 
 # See Also
