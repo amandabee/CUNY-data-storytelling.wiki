@@ -6,8 +6,7 @@ There are two file types that you'll encounter. A "Shapefile" is actually a .zip
 
 Two great resources: http://www.mappinghacks.com/data/ and http://geocommons.com
 
-And our own research center http://researchcenter.journalism.cuny.edu/digital-maps-database/
-
+And [our own research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) though the database is not kept up to date, so always look for the source URL. 
 
 ### International
 
@@ -20,6 +19,7 @@ US State Boundaries: http://geocommons.com/overlays/21519
 ### Local
 
 http://digitaltutorials.jrn.columbia.edu/?p=1217 
+http://www.nyc.gov/html/dcp/html/bytes/dwndistricts.shtml
 
 [NYC's data portal](https://nycopendata.socrata.com/) includes lots of curious and obscure data sets including things like shapefiles for NYC BIDs.
 
