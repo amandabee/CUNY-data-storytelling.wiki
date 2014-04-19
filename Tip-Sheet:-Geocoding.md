@@ -13,6 +13,8 @@ Texas A&M has a [free service](http://geoservices.tamu.edu/Services/Geocode/), b
 
 Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that he uses.  
 
+[GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b)???
+
 ## R
 R is incredible (and if you're thinking of digging into it, get RStudio!). `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time. 
 
