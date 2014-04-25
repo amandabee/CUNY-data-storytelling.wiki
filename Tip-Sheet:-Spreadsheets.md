@@ -133,16 +133,18 @@ So we need to know how many characters there are in the cell, and we need the po
 
 How do we find out how many characters are in A1? With `=LEN(A1)`
 How do we find out the position of the first `(`? With `=FIND(A1,"(")` -- you can put any character in quotes there. We'd find the first "q" with `=FIND(A1,"q")`.
-If the length is in B1 and the position in C1, we can calculate the difference with `=B1-C1`. Or we could use a compound formula to calculate the difference: `=LEN(A1)-FIND(A1,"(")`
+If the length is in B1 and the position in C1, we can calculate the difference with `=B1-C1`.
 
-|  A                                                    | B          | C               | D           | 
-|-------------------------------------------------------|------------|-----------------|-------------|
-| 429 127 St New York, NY 10027 (40.8, -73.95     | `=LEN(A1)` | `=FIND(A1,"(")` |   =LEN(A1)-FIND(A1,"(")|   
-| 1577 Coney Island Ave Bklyn, NY 11230 (40.62, -73.96) |  53        | 39              |   14        |   
-| 225 Broadway New York, NY 10007 (40.71, -74.2)        |  46        | 33              |   13        |   
-| 5006 8th Ave Bklyn, NY 11220 (40.64, -74)             |  41        | 30              |   11        |   
-| 6809 20th Ave Bklyn, NY 11204 (40.61, -73.99)         |  45        | 31              |   14        |   
-| 787 Lafayette Ave Bklyn, NY 11221 (40.69, -73.94)     |  49        | 35              |   14        |      
+|  A                                                    | B          | C               | D        | 
+|-------------------------------------------------------|------------|-----------------|----------|
+| 429 127 St New York, NY 10027 (40.8, -73.95)          | `=LEN(A1)` | `=FIND(A1,"(")` | `=B1-C1` |   
+| 1577 Coney Island Ave Bklyn, NY 11230 (40.62, -73.96) |  53        | 39              |   14     |   
+| 225 Broadway New York, NY 10007 (40.71, -74.2)        |  46        | 33              |   13     |   
+| 5006 8th Ave Bklyn, NY 11220 (40.64, -74)             |  41        | 30              |   11     |   
+| 6809 20th Ave Bklyn, NY 11204 (40.61, -73.99)         |  45        | 31              |   14     |   
+| 787 Lafayette Ave Bklyn, NY 11221 (40.69, -73.94)     |  49        | 35              |   14     |      
+
+So we can plug `D1` into our `=RIGHT()` formula: `=RIGHT(A1,D1)` to use the value that we calculated. Try that out, to make sure you understand how these formulas are each working. And then, let's try bundling them all into one formula, but substituting formulas for individual cell references. If B1 is `=LEN(A1)` and C1 is `=FIND(A1,"(")` then D1 is just `=LEN(A1)-FIND(A1,"(")`. Basic substitution. And ... if D1 is `=LEN(A1)-FIND(A1,"(")` then we can just write our `=RIGHT` function as one series of nested functions:  `=RIGHT(A1,LEN(A1)-FIND(A1,"("))` 
 
 PS. It turns out you can also [remove line breaks](http://www.excelblog.ca/remove-line-breaks-from-excel-cell/) using search and replace or `=CLEAN()` 
 
