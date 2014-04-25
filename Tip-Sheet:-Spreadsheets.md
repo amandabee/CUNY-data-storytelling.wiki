@@ -119,5 +119,29 @@ Say you have a column of "borocd" values -- lots of NYC data includes exactly th
 
 Try it out. 
 
+### Compound formulas
+
+We were working with a uniquely challenging CSV this week, one that had one column full of line breaks. Each cell looked something like this:
+
+> "429 127 Street
+> New York, NEW YORK 10027
+> (40.813196742697244, -73.95433261286013)"
+
+Text to Columns wasn't working out, so we tried another tack. In the example below, the string is all on one line to make it easier to work with here, but the strategy will work even with the line breaks. 
+
+|  A  | B            | C           |
+|-----|--------------|-------------|
+| 101 |`=LEN(A1)`    |`=FIND(A1,"(")`|
+| 201 | 01           | 2           |
+| 301 | 01           | 3           |
+| 401 | 01           | 4           |
+| 102 | 02           | 1           |
+| 102 | 02           | 1           |
+
+PS. It turns out you can also [remove line breaks](http://www.excelblog.ca/remove-line-breaks-from-excel-cell/) using search and replace. 
+
+### VLOOKUP
+
+
 ### Pivot Tables
 Far and away the most confusing and powerful feature of any spreadsheet program is the Pivot Table. A pivot table lets you reshape rows and columns. (coming soon!)
