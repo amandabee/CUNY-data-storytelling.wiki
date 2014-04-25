@@ -52,7 +52,9 @@ But if you pull that formula down to populate other cells, it will auto incremen
 ...      |
 **101**  |_Mean_           | `=AVERAGE(B1:B100)` |
 
-_Tinker!_ Figure out what happens when you drag a formula to the right instead of down.
+_Tinker!_ Figure out what happens when you drag a formula to the right instead of down. 
+
+_Read Up_ Or just [read up](http://www.owenbloggers.com/2011/05/13/excel-tip-of-the-week-absolute-and-relative-cell-references/) on relative and absolute cell references. Try hitting <kbd>Command</kbd><kbd>t</kbd> after you add a cell reference, for extra bonus fun.
 
 ### Splitting and combining cells
 Data comes in all kinds of shapes and forms, and you often need to reshape it. OpenRefine is handy for that sometimes, but you can do a lot of reshaping right inside Excel. Let's say I have a list that looks something like this:
@@ -146,9 +148,55 @@ If the length is in B1 and the position in C1, we can calculate the difference w
 
 So we can plug `D1` into our `=RIGHT()` formula: `=RIGHT(A1,D1)` to use the value that we calculated. Try that out, to make sure you understand how these formulas are each working. And then, let's try bundling them all into one formula, but substituting formulas for individual cell references. If B1 is `=LEN(A1)` and C1 is `=FIND(A1,"(")` then D1 is just `=LEN(A1)-FIND(A1,"(")`. Basic substitution. And ... if D1 is `=LEN(A1)-FIND(A1,"(")` then we can just write our `=RIGHT` function as one series of nested functions:  `=RIGHT(A1,LEN(A1)-FIND(A1,"("))` 
 
-PS. It turns out you can also [remove line breaks](http://www.excelblog.ca/remove-line-breaks-from-excel-cell/) using search and replace or `=CLEAN()` 
+PS. It turns out you can also [remove line breaks](http://www.excelblog.ca/remove-line-breaks-from-excel-cell/) using search and replace or `=CLEAN()`. That would have been much easier but so much less fun. 
 
 ### VLOOKUP
+The `=WEEKDAY()` function is handy for finding out what day of the week a date falls on, but it just returns a number. 1 for Sunday, 2 for Monday, etc. About like this:
+
+|  A            | B          | 
+|---------------|------------|
+| 4/15/14 2:33	| `=WEEKDAY(A1)`	|
+| 3/28/14 8:24	| 6	|
+| 4/10/14 4:12	| 5	|
+| 8/26/14 9:32	| 3	|
+
+That's nice, but what day of the week is 5 again? If you're not [Brazilian](http://www.learn-portuguese-with-rafa.com/days-of-the-week-in-portuguese.html) you don't actually think of weekdays in terms of numbers. Enter, `=VLOOKUP()`.
+
+Make a separate lookup table. You can put it on its own sheet, or just off the right someplace: 
+
+| G | H         | 
+|---|-----------|
+| 1 | Sunday	|
+| 2 | Monday	|
+| 3 | Tuesday	|
+| 4 | Wednesday	|
+| 5 | Thursday	|
+| 6 | Friday	|
+| 7 | Saturday	|
+
+`=VLOOKUP()` takes at least three variables: the value to look for, the table to look in and the column of that table to use as the new value. The fourth variable is optional, but worth exploring if you want to get fancy. For now we'll use the first three. Our first is the value returned by the `=WEEKDAY()` function. Our second is a range, `G1:H7` -- the range that includes our lookup table. And we want to get our new values from the second of the two columns. So our formula will start out looking like `=VLOOKUP(B1,G1:H7,2)` -- when you try to fill in the rest of the column, however, you're going to discover that you only want [relative cell references](#cell-references) for the first variable. Your lookup table isn't moving. So lock it in with `G$1:H$7`:
+
+|  A            | B          |  C         |
+|---------------|------------|------------|
+| 4/15/14 2:33	| `=WEEKDAY(A1)` | `=VLOOKUP(B1,G$1:H$7,2)`
+| 3/28/14 8:24	| 6        | Friday        |
+| 4/10/14 4:12	| 5        | Thursday      |
+| 8/26/14 9:32	| 3        | Tuesday       |
+
+
+_Try it_ -- see if you can reproduce this with a compound function instead of a separate column for `=WEEKDAY()` and then take a stab at working with a more complex lookup table. Say you actually want the values from column I instead of H:
+
+| G | H         | I        | 
+|---|-----------|----------| 
+| 1 | Sunday	| n/a      | 
+| 2 | Monday	| Housing  | 
+| 3 | Tuesday	| Biz Dev  | 
+| 4 | Wednesday	| Transpo  | 
+| 5 | Thursday	| Health   | 
+| 6 | Friday	| Labor    | 
+| 7 | Saturday	| n/a      | 
+
+
 
 
 ### Pivot Tables
