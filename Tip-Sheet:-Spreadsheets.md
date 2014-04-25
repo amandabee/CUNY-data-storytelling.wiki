@@ -127,18 +127,24 @@ We were working with a uniquely challenging CSV this week, one that had one colu
 > New York, NEW YORK 10027
 > (40.813196742697244, -73.95433261286013)"
 
-Text to Columns wasn't working out, so we tried another tack. In the example below, the string is all on one line to make it easier to work with here, but the strategy will work even with the line breaks. 
+We wanted the latitude and longitude values, but Text to Columns wasn't working out, so we tried another tactic. The lat/lon pairs are each about 40 characters, so we could use `=RIGHT(A1, 40)` to take the last (or right-most) 40 characters. Unfortunately, some of the values are shorter than others. So what we really need to know, before we can use `=RIGHT()` is how many characters make up the portion that we want. 
 
-|  A  | B            | C           |
-|-----|--------------|-------------|
-| 101 |`=LEN(A1)`    |`=FIND(A1,"(")`|
-| 201 | 01           | 2           |
-| 301 | 01           | 3           |
-| 401 | 01           | 4           |
-| 102 | 02           | 1           |
-| 102 | 02           | 1           |
+So we need to know how many characters there are in the cell, and we need the position of the `(` in the cell. And then we can find out the difference -- that will tell us how many characters there are after the `(`. If that's already puzzling to you, stop and sketch it out. How would you figure out the number of characters to the right of something?
 
-PS. It turns out you can also [remove line breaks](http://www.excelblog.ca/remove-line-breaks-from-excel-cell/) using search and replace. 
+How do we find out how many characters are in A1? With `=LEN(A1)`
+How do we find out the position of the first `(`? With `=FIND(A1,"(")` -- you can put any character in quotes there. We'd find the first "q" with `=FIND(A1,"q")`.
+If the length is in B1 and the position in C1, we can calculate the difference with `=B1-C1`. Or we could use a compound formula to calculate the difference: `=LEN(A1)-FIND(A1,"(")`
+
+|  A                                                    | B          | C               | D           | 
+|-------------------------------------------------------|------------|-----------------|-------------|
+| 429 127 St New York, NY 10027 (40.8, -73.95     | `=LEN(A1)` | `=FIND(A1,"(")` |   =LEN(A1)-FIND(A1,"(")|   
+| 1577 Coney Island Ave Bklyn, NY 11230 (40.62, -73.96) |  53        | 39              |   14        |   
+| 225 Broadway New York, NY 10007 (40.71, -74.2)        |  46        | 33              |   13        |   
+| 5006 8th Ave Bklyn, NY 11220 (40.64, -74)             |  41        | 30              |   11        |   
+| 6809 20th Ave Bklyn, NY 11204 (40.61, -73.99)         |  45        | 31              |   14        |   
+| 787 Lafayette Ave Bklyn, NY 11221 (40.69, -73.94)     |  49        | 35              |   14        |      
+
+PS. It turns out you can also [remove line breaks](http://www.excelblog.ca/remove-line-breaks-from-excel-cell/) using search and replace or `=CLEAN()` 
 
 ### VLOOKUP
 
