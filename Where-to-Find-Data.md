@@ -74,6 +74,13 @@ The [Knight Center for Journalism in the Americas is offering an online course](
 
 Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is interesting, but you'll want to make sure you understand the provenance of any material you find there. 
 
+## To Do
+The following are some roundups that I haven't had a chance to go through:
+http://publicrecords.onlinesearches.com/UnitedStates.htm 
+http://publicrecords.searchsystems.net/United-States/
+http://enigma.io/
+http://www.reporter.org/desktop/
+
 # See Also
 [This Page](Where-to-Find-Data) [Search Strategies](Search-Strategies-that-work-pretty-well) and [Shapefiles](Where-to-Find-Shapefiles)
 
