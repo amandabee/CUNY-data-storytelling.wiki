@@ -76,12 +76,16 @@ Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is i
 
 ## To Do
 The following are some roundups that I haven't had a chance to go through:
-http://publicrecords.onlinesearches.com/UnitedStates.htm 
-http://publicrecords.searchsystems.net/United-States/
-http://enigma.io/
-http://www.reporter.org/desktop/
-http://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public  
-http://www.reddit.com/r/datasets  
+<http://publicrecords.onlinesearches.com/UnitedStates.htm>   
+<http://publicrecords.searchsystems.net/United-States/>   
+<http://enigma.io/>   
+<http://www.reporter.org/desktop/>   
+<http://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public>     
+<http://www.reddit.com/r/datasets>     
+<http://databib.org/>     
+<http://dirtdiggersdigest.org/enforcement>      
+<http://tinyurl.com/mrrokph>     
+<http://openprism.thomaslevine.com>     
 
 # See Also
 [This Page](Where-to-Find-Data) [Search Strategies](Search-Strategies-that-work-pretty-well) and [Shapefiles](Where-to-Find-Shapefiles)
