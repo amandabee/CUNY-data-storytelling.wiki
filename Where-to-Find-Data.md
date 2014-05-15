@@ -80,6 +80,8 @@ http://publicrecords.onlinesearches.com/UnitedStates.htm
 http://publicrecords.searchsystems.net/United-States/
 http://enigma.io/
 http://www.reporter.org/desktop/
+http://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public  
+http://www.reddit.com/r/datasets  
 
 # See Also
 [This Page](Where-to-Find-Data) [Search Strategies](Search-Strategies-that-work-pretty-well) and [Shapefiles](Where-to-Find-Shapefiles)
