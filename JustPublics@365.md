@@ -1,4 +1,4 @@
-Links and notes for Aug 9 Workshop
+Very rough links and notes for Aug 9 Workshop
 
 
 # Presentation URLs
