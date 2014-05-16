@@ -74,6 +74,8 @@ The [Knight Center for Journalism in the Americas is offering an online course](
 
 Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is interesting, but you'll want to make sure you understand the provenance of any material you find there. 
 
+[Data.gov](https://www.data.gov) is the home of the US Government's open data. Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more.
+
 ## To Do
 The following are some roundups that I haven't had a chance to go through:
 <http://publicrecords.onlinesearches.com/UnitedStates.htm>   
