@@ -26,7 +26,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [National Institutes of Health](http://grants.nih.gov/grants/policy/data_sharing/data_sharing_resources.htm)
 + [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html)
 + [CDC](http://www.cdc.gov/datastatistics/)
-- World Health Organization, World Bank, NGOs, UN
+- [World Health Organization](http://www.who.int/research/en/), World Bank, NGOs, UN
 
 ### Courts
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
