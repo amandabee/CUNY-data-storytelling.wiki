@@ -8,13 +8,13 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
 
 ### New York State
-+ [Open NY][https://data.ny.gov/] is a data repository for many executive branch agencies and authorities.
-+ [NYS GIS Clearinghouse][http://gis.ny.gov/] contains a lot of statewide and local geographic data. Registration may be required for certain data.
-+ [OpenBudget][http://openbudget.ny.gov] allows access to current and prior year state budget data in machine-readable formats. There are also [archived financial plans][http://openbudget.ny.gov/budgetArchives.html]documents dating back to 1954.
-+ [Open Senate][http://www.nysenate.gov/open] allows access to a ton of state legislative data.
-+ [Open Book New York][http://www.openbooknewyork.com/] allows access local government spending, state contracts, state spending, state payments, and public authority information.
-+ [New York State Archives][http://www.archives.nysed.gov/] Not necessarily machine-readable, but a great resource for historic information.
-+ [NY State Legislature][http://public.leginfo.state.ny.us/menuf.cgi] Not necessarily machine-readable, but has a compilation of all state laws.
++ [Open NY](https://data.ny.gov/) is a data repository for many executive branch agencies and authorities.
++ [NYS GIS Clearinghouse](http://gis.ny.gov/) contains a lot of statewide and local geographic data. Registration may be required for certain data.
++ [OpenBudget](http://openbudget.ny.gov) allows access to current and prior year state budget data in machine-readable formats. There are also [archived financial plans](http://openbudget.ny.gov/budgetArchives.html) documents dating back to 1954.
++ [Open Senate](http://www.nysenate.gov/open) allows access to a ton of state legislative data.
++ [Open Book New York](http://www.openbooknewyork.com/) allows access local government spending, state contracts, state spending, state payments, and public authority information.
++ [New York State Archives](http://www.archives.nysed.gov/) Not necessarily machine-readable, but a great resource for historic information.
++ [NY State Legislature](http://public.leginfo.state.ny.us/menuf.cgi) Not necessarily machine-readable, but has a compilation of all state laws.
 
 
 ### State level data
