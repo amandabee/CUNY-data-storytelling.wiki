@@ -1,6 +1,6 @@
 (especially royalty free ones)
 
-Read up on what [Creative Commons licenses](http://creativecommons.org/) mean and don't mean. 
+Read up on what [Creative Commons licenses](http://creativecommons.org/) mean and don't mean. Did you find a photo on the internet that you're interested in using? [Find out who took it](http://craft-ii.tumblr.com/post/83511431525/shihlun-a-fire-burns-in-the-bronx-while-local). Just because a photo isn't licensed for reuse, that doesn't mean you can't ask.
 
 #### Photos 
 
@@ -20,7 +20,6 @@ Read up on what [Creative Commons licenses](http://creativecommons.org/) mean an
 * [Google's advanced image search](https://www.google.com/advanced_image_search) lets you specify the terms.
 * [Flickr advanced searches](https://www.flickr.com/search/advanced/?q=bronx%20fire)
 
-And keep in mind that in many cases all you have to do is ask for permission. 
 
 #### Clipart and Vector Graphics
 I have a long list of open and/or royalty free clipart on my [Pinboard](https://pinboard.in/u:amanda/t:clipart/) account. 
