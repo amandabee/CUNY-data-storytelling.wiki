@@ -1,0 +1,32 @@
+
+
+## National Organizations
+### Gov't Agencies
++ [Bureau of Justice Statistics](http://www.bjs.gov/index.cfm?ty=tp&tid=146#data_collections)
++ US DOJ's [Office of Juvenile Justice and Delinquency Prevention] (http://www.ojjdp.gov/ojstatbb/default.asp)
+
+### Independent
++ [Urban Institute](http://www.urban.org/toolkit/databases/) maintains a number of relevant data sets, including the Federal Justice Statistics Resource Center. 
+
+## Other Newsrooms
+Loads of newsroom publish the data they've worked with. It isn't usually tagged or sorted, but there's often good stuff there. 
+
++ [Buzz Feed](https://github.com/BuzzFeedNews/everything)
++ [The Guardian](http://www.theguardian.com/news/datablog/interactive/2013/jan/14/all-our-datasets-index)
++ [Huffington Post](https://github.com/huffpostdata)
++ [Los Angeles Times Data Desk](http://www.latimes.com/local/datadesk/)
++ [ProPublica](https://projects.propublica.org/data-store/)
++ [538](https://github.com/fivethirtyeight/data)
+
+
+## State and Local Resources
+
+
+
+
+
+
+# Resources to keep an eye on
+
++ [Winny de Jong's Data Journalism Links](http://datajournalismlinks.net/)
++ some [lists](http://simonrogers.net/2014/09/30/journalist-datastores-where-can-you-find-them-a-list/) of [lists](https://github.com/showcases/open-journalism) might also prove helpful
