@@ -17,6 +17,8 @@ Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that
 
 The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. Have more than 1000? Consider [`split`](http://ss64.com/bash/split.html)!
 
+I have no idea who is behind [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/batch-geocode/) but it does a great job with small batches for free. 
+
 ## R
 R is super powerful but the learning curve is super steep. If you're ready to get to know R, start by getting [RStudio](http://www.rstudio.com/). Seriously. Don't try to use R without it.  R's `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time. 
 
