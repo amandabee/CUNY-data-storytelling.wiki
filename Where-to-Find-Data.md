@@ -26,6 +26,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [International census data](http://www.census.gov/population/international/links/stat_int.html)
 + [General Social Survey](http://www3.norc.org/GSS+Website/)
 + [FedStats](http://www.fedstats.gov/)
++ [FRED](http://research.stlouisfed.org/fred2/) collates 240,000 US and international data sets related to economic indicators. State by state employment and population, for instance. 
 
 #### Children
 + [National Center for Children in Poverty](http://nccp.org/tools/demographics/)
