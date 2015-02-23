@@ -15,7 +15,11 @@ Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that
 
 [GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b)???
 
-The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. Have more than 1000? Consider [`split`](http://ss64.com/bash/split.html)!
+The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. Look for the "Address Batch" link in the left-hand nav bar. Have more than 1000? Consider [`split`](http://ss64.com/bash/split.html)! Formatting matters. The Census provides a very handy, if cryptic, sample file at <http://geocoding.geo.census.gov/geocoder/Addresses.csv>:
+
+> 1,4600 Silver Hill Rd,Suitland,MD,20746
+
+What they mean is that you should submit a CSV in the form `id, street address, city, state, zip`. If your addresses are broken out differently, take a look at some of my favorite [spreadsheet functions](./Tip-Sheet:-Spreadsheets) for ideas about good tools for dividing and recombining columns. 
 
 I have no idea who is behind [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/batch-geocode/) but it does a great job with small batches for free. 
 
