@@ -26,10 +26,9 @@ You're probably used to using passwords as your default authentication method, b
 
 If you want help generating and using SSH keys, let me know!
 
-# Advanced SSH
+## Advanced SSH
 You can actually do some super cool things with your own `.ssh/config` file. Nudge me if you're curious. 
 
- 
 
 
 Feedback? Edits? You are welcome to edit this page, all you need is a Github account. And if you see a problem here that you're not personally inclined to fix, don't hesitate to [file an issue](https://github.com/amandabee/CUNY-SOJ-data-storytelling/issues)
