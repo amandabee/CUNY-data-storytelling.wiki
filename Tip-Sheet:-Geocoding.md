@@ -1,4 +1,4 @@
-Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. 
+If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), I have a [pretty good walkthrough](http://amandabee.github.io/CUNY-data-skills/hands-on/mapping.html) that should help you connect your data to a shapefile. 
 
 If you're using CartoDB to map points (rather than shapes), you're guaranteed to hit the cap on their free geocoding service. Honestly, if you have the money, their [rates are competitive](https://cartodb.com/terms#geocodings) and you should go ahead and pay for their excellent services. If, however, you don't have the money, or you didn't realize you should be rationing your requests until it was too late, all is not lost.
 
