@@ -6,7 +6,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
 + Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
-+ BetaNYC keeps a roundup of [open data resources](https://docs.google.com/spreadsheets/d/1R7O_FZLNB8VV5eoPDNATb-f0njjUsJwmz22cT_OB3fw/edit?pli=1#gid=0) that 
++ BetaNYC keeps a roundup of [open data resources](https://docs.google.com/spreadsheets/d/1R7O_FZLNB8VV5eoPDNATb-f0njjUsJwmz22cT_OB3fw/edit?pli=1#gid=0)  
 
 ### New York State
 + [Open NY](https://data.ny.gov/) is a data repository for many executive branch agencies and authorities.
@@ -47,6 +47,8 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 
 ### Courts
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
++ [TRAC](http://trac.syr.edu/) keeps excellent data on US immigration courts, as well as the IRS, ATF and FBI.
++ I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources. 
 
 ### Veterans Affairs
 
@@ -61,7 +63,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [Corporation Wiki](http://www.corporationwiki.com) aggregates public records related to US corporations. They're more than a little vague about who is behind the site, but it is [registered to](http://www.whois.com/whois/corporationwiki.com) one Michael Prince of Sagewire Research LLC. As with Wikipedia, this is not the final say, but a good place to start.
 
 ### Immigration Resources
-+ [TRAC][8] 
++ [TRAC](http://trac.syr.edu/immigration/index.html) keeps excellent data on US immigration courts, backlogs, proceedings and deportations. 
 
 ### Weather, Disasters and the Environment
 + IRE's tips for [covering Superstorm Sandy](http://ire.org/resource-center/hurricane-sandy/) are full of great resources
@@ -117,4 +119,3 @@ This page is a wiki. All you need is a Github account and you can add to it!
  [6]: https://data.cityofnewyork.us/
  [7]: http://www.ibo.nyc.ny.us/
  [10]: http://www.bradycampaign.org/
- [8]: http://trac.syr.edu/immigration/index.html
