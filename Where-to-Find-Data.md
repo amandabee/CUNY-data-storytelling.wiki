@@ -36,6 +36,8 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 
 #### Children
 + [National Center for Children in Poverty](http://nccp.org/tools/demographics/)
++ I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources. 
++ [Child Welfare Statistics](https://www.childwelfare.gov/topics/systemwide/statistics/childwelfare-foster/)
 
 ### Health Information
 + [OSHA](https://www.osha.gov/oshstats/index.html)
@@ -47,7 +49,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 
 ### Courts
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
-+ [TRAC](http://trac.syr.edu/) keeps excellent data on US immigration courts, as well as the IRS, DEA, ATF and FBI.
++ [TRAC](http://trac.syr.edu/) keeps excellent data on US immigration courts, as well as the IRS, DEA, ATF and FBI. They maintain a great series on [judicial case loads](http://tracfed.syr.edu/judges/interp/)
 + I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources. 
 
 ### Veterans Affairs
