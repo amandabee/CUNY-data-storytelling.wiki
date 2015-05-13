@@ -6,6 +6,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [NYC Open Data][6] is billed as a single repository for all data produced by New York City agencies, but it is very hard to discover useful data there and often hard to find data that you already know is in the repository. You're better off looking through individual agencies to start with. 
 + [Independent Budget Office][7] publishes extensive reports on city spending and budget issues. They're an incredible resource (one Urban students should already be familiar with). 
 + Gotham Gazette maintains a [running round up of reports](http://www.gothamgazette.com/thisweek/reports.php) on the city. It isn't very well organized, but there's a lot there. 
++ BetaNYC keeps a roundup of [open data resources](https://docs.google.com/spreadsheets/d/1R7O_FZLNB8VV5eoPDNATb-f0njjUsJwmz22cT_OB3fw/edit?pli=1#gid=0) that 
 
 ### New York State
 + [Open NY](https://data.ny.gov/) is a data repository for many executive branch agencies and authorities.
@@ -16,12 +17,17 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [New York State Archives](http://www.archives.nysed.gov/) Not necessarily machine-readable, but a great resource for historic information.
 + [NY State Legislature](http://public.leginfo.state.ny.us/menuf.cgi) Not necessarily machine-readable, but has a compilation of all state laws.
 
+### Tri-State Region
++ [CT Transit](http://www.cttransit.com/about/developers/realtimedata/) publishes realtime data from the Connecticut Transit authority. 
++ [Jersey City, NJ Offical Portal](http://www.cityofjerseycity.com/data/) and [Open Jersey City](https://data.openjerseycity.org/dataset)
++ [New Jersey State GIS](http://www.state.nj.us/dep/gis/)
 
 ### State level data
 + Search Systems maintains a database of available [public records by US states and Canadian provinces](http://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State). The site itself is vague about who runs it -- it is [registered to a Tim Kostner of CA](http://www.whois.com/whois/searchsystems.net). Use your judgement!
 
 ### Demographics
-+ [US Census](http://www.cenus.gov)
++ [US Census](http://www.cenus.gov) is a huge resource.
++ The National Historical Geographic Information System ([NHGIS](https://www.nhgis.org/) ) provides, free of charge, aggregate census data and GIS-compatible boundary files for the United States between 1790 and 2013. 
 + [United Nations databases](http://data.un.org)
 + [International census data](http://www.census.gov/population/international/links/stat_int.html)
 + [General Social Survey](http://www3.norc.org/GSS+Website/)
