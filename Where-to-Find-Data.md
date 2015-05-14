@@ -40,6 +40,8 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [Child Welfare Statistics](https://www.childwelfare.gov/topics/systemwide/statistics/childwelfare-foster/)
 + [AFCARS](http://www.acf.hhs.gov/programs/cb/research-data-technology/statistics-research/afcars) or  Adoption and Foster Care Analysis and Reporting System
 + [The Center for State Foster Care and Adoption Data](http://www.chapinhall.org/news/spotlight/center-state-foster-care-and-adoption-data)
++ HHS Administration for Children & Families [Child Welfare Outcomes Report](http://www.acf.hhs.gov/programs/cb/resource/cwo-09-12)
+
 
 ### Health Information
 + [OSHA](https://www.osha.gov/oshstats/index.html)
