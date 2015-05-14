@@ -38,6 +38,8 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [National Center for Children in Poverty](http://nccp.org/tools/demographics/)
 + I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources. 
 + [Child Welfare Statistics](https://www.childwelfare.gov/topics/systemwide/statistics/childwelfare-foster/)
++ [AFCARS](http://www.acf.hhs.gov/programs/cb/research-data-technology/statistics-research/afcars) or  Adoption and Foster Care Analysis and Reporting System
++ [The Center for State Foster Care and Adoption Data](http://www.chapinhall.org/news/spotlight/center-state-foster-care-and-adoption-data)
 
 ### Health Information
 + [OSHA](https://www.osha.gov/oshstats/index.html)
