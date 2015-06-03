@@ -10,7 +10,7 @@ makes it easy to slice your data.
 First time: [install CSVkit](./Tutorial:-Installing-CSVKit) 
 
 From the command-line: `mv Medicaid-Hugely-Long-Filename-Really-Oh-My-God-Make-It-Stop13.txt
-medpuf13.txt` (Did we lose you already? you might need some [Command Line Basics](http://amandabee.github.io/CUNY-data-skills/hands-on/csvkit.html))
+medpuf13.txt` (Did we lose you already? you might need some [Command Line Basics](http://amandabee.github.io/CUNY-data-skills/hands-on/csvkit.html) and I might need to consolidate my two [command line rundowns](http://amandabee.github.io/CUNY-data-skills/hands-on/command.html))
 
 We're going to use csvcut to figure out what this file is. Gotta tell it
 we're working with tab delimited, not a true CSV, so we need the `-t` flag.
