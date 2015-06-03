@@ -1,3 +1,5 @@
+Note: there's an [alternate method[(http://amandabee.github.io/CUNY-data-skills/hands-on/command.html), a better one if you're planning to do more with Python than just csvkit. 
+
 [CSVkit](http://csvkit.readthedocs.org/) is a suite of utilities written in 
 [Python](http://en.wikipedia.org/wiki/Python_%28programming_language%29). It is available as a Python module, which means we can use one of Python's module installers to install it on your computer. OSX ships with easy_install by default, but [like a lot of people](http://stackoverflow.com/questions/3220404/why-use-pip-over-easy-install), I prefer `pip`. In class, I had everyone check to see if pip was installed and it turned out that for almost all of us, it wasn't. 
 
