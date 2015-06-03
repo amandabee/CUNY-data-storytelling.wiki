@@ -1,4 +1,4 @@
-From Mike Stucka, one more CSVkit tutorial. 
+From Mike Stucka, one more CSVkit tutorial:
 
 Medicaid just dumped another big hunk of data, which is big enough to break
 Access and probably large enough to slow down folks that only want to work
