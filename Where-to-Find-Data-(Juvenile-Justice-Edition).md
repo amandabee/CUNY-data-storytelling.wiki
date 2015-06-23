@@ -1,6 +1,6 @@
-Note, if you'd like the rest of my talk on [Telling Better Stories with Data](http://freegreentea.info/talks/JohnJay2014/#/), it's online. 
----
+This list was compiled for John Jay's Tow Fellowship Symposium 2014 in conjunction with our workshop on [Telling Better Stories with Data](http://freegreentea.info/talks/JohnJay2014/#/). 
 
+You're welcome to add resources, or [request help finding a resource](https://github.com/amandabee/CUNY-data-storytelling/issues) that isn't listed. 
 
 ## National Organizations
 ### Gov't Agencies
