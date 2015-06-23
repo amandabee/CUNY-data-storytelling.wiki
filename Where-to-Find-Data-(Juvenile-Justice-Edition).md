@@ -6,6 +6,8 @@ Note, if you'd like the rest of my talk on [Telling Better Stories with Data](ht
 ### Gov't Agencies
 + [Bureau of Justice Statistics](http://www.bjs.gov/index.cfm?ty=tp&tid=146#data_collections)
 + US DOJ's [Office of Juvenile Justice and Delinquency Prevention] (http://www.ojjdp.gov/ojstatbb/default.asp)
++ [Bureau of Prisons Inmate Locator](http://www.bop.gov/inmateloc/)
+
 
 ### Independent
 + [Urban Institute](http://www.urban.org/toolkit/databases/) maintains a number of relevant data sets, including the Federal Justice Statistics Resource Center. 
