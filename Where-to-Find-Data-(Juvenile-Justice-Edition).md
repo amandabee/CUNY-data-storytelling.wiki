@@ -2,10 +2,34 @@ This list was compiled for John Jay's Tow Fellowship Symposium 2014 in conjuncti
 
 You're welcome to add resources, or [request help finding a resource](https://github.com/amandabee/CUNY-data-storytelling/issues) that isn't listed. 
 
+## Unadvertised Data
+
++ [Let me get that data for you](http://lmgtdfy.usopendata.org/) will scour any website and identify what appear to be data sets -- xls files, 
+
 ## National Organizations
 ### Gov't Agencies
++ US DOJ's [Office of Juvenile Justice and Delinquency Prevention] (http://www.ojjdp.gov/ojstatbb/default.asp) maintains a [Compendium of National Juvenile Justice Data Sets](http://www.ojjdp.gov/ojstatbb/Compendium/default.asp) that includes a number of excellent data sources on well being, incarceration and juvenile crime:
+ + + Census of Juveniles in Residential Placement
+ + + Monitoring the Future:  A Continuing Study of the Lifestyles and Values of Youth
+ + + Uniform Crime Reports, Summary Reporting of Offenses and Arrests
+ + + National Incident Based Reporting System
+ + + National Longitudinal Survey of Youth 1997
+ + + The National Youth Risk Behavior Survey
+ + + National Crime Victimization Survey
+ + + National Child Abuse and Neglect Data System Child File
+ + + Juvenile Residential Facility Census
+ + + Police-Public Contact Survey
+ + + Survey of Youth in Residential Placement
+ + + Deaths in Custody Reporting Program
+ + + National Longitudinal Study of Adolescent Health
+ + + National Survey of Child and Adolescent Well-Being
+ + + Survey of Youth in Custody
+ + + Children in Custody Census
+
+
+. Their [Statistical Briefing Book](http://www.ojjdp.gov/ojstatbb/) is also an excellent resource for both national data and state level data. 
 + [Bureau of Justice Statistics](http://www.bjs.gov/index.cfm?ty=tp&tid=146#data_collections)
-+ US DOJ's [Office of Juvenile Justice and Delinquency Prevention] (http://www.ojjdp.gov/ojstatbb/default.asp)
++ 
 + [Bureau of Prisons Inmate Locator](http://www.bop.gov/inmateloc/)
 
 
