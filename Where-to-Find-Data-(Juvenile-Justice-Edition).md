@@ -36,6 +36,19 @@ You're welcome to add resources, or [request help finding a resource](https://gi
 + [Urban Institute](http://www.urban.org/toolkit/databases/) maintains a number of relevant data sets, including the Federal Justice Statistics Resource Center. 
 + [National Association of Youth Courts](http://www.youthcourt.net/?page_id=24)
 + [Transactional Records Access Clearinghouse](http://trac.syr.edu/) at Syracuse University compiles and publishes extensive data on federal enforcement, staffing and spending. None of it is juvenile specific, but their [immigration project](http://trac.syr.edu/immigration/) tracks deportation backlogs, proceedings and outcomes. They also track a range of data on the [ATF](http://trac.syr.edu/tracatf), [FBI](http://trac.syr.edu/tracfbi) and [IRS](http://trac.syr.edu/tracirs/).
+ + [National Center for State Courts](http://www.ncsc.org) maintains a [Juvenile Justice Resource Guide](http://www.ncsc.org/topics/children-families-and-elders/juvenile-justice-and-delinquency/resource-guide.aspx) with dozens of reports available on:  
+ + Delinquency Prevention
+ + Evidence Based Programs
+ + Girls and Minorities
+ + Juvenile Court and Case Management
+ + Juvenile Court Jurisdiction and Structure
+ + Juveniles Tried As Adults
+ + Mental Health
+ + Program Evaluation
+ + Sentencing Detention Probation
+ + Specialized Courts for Juveniles
+ + Trends and Statistics
+Most of the NCSC resources are PDFs rather than raw data sets, but the reports are well footnoted and provide an excellent starting point for identifying researchers with data you're looking for. Remember: you can always ask for raw data even if an author chose not to publish it. Note that each report is assigned to exactly one category. An evaluation of an evidence based mental health program might be under Program Evaluation, Evidence Based Programs or Mental Health. 
 
 ## Other Newsrooms
 Loads of newsroom publish the data they've worked with. It isn't usually tagged or sorted, but there's often good stuff there. 
