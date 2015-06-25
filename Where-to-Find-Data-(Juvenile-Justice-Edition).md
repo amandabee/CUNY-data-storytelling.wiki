@@ -70,7 +70,7 @@ Loads of newsroom publish the data they've worked with. It isn't usually tagged 
 ### State Resources
 
 
-+ Alabama
+<!-- + Alabama
 + Alaska
 + Arizona
 + Arkansas
@@ -83,7 +83,7 @@ Loads of newsroom publish the data they've worked with. It isn't usually tagged 
 + Hawaii
 + Idaho
 + Illinois
-+ Indiana
++ Indiana -->
 + [Iowa](http://www.humanrights.iowa.gov/cjjp/data_resources/index.htmla)
 + Kansas
 + Kentucky
