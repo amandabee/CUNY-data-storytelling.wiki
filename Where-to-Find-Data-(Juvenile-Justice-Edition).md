@@ -68,7 +68,7 @@ Loads of newsroom publish the data they've worked with. It isn't usually tagged 
 ## State and Local Resources
 
 ### State Resources
-
+Looking for resources on a state you don't see listed? [Let me know!](https://github.com/amandabee/CUNY-data-storytelling/issues)
 
 <!-- + Alabama
 + Alaska
@@ -85,7 +85,7 @@ Loads of newsroom publish the data they've worked with. It isn't usually tagged 
 + Illinois
 + Indiana -->
 + [Iowa](http://www.humanrights.iowa.gov/cjjp/data_resources/index.htmla)
-+ Kansas
+<!-- + Kansas
 + Kentucky
 + Louisiana
 + Maine
@@ -114,12 +114,12 @@ Loads of newsroom publish the data they've worked with. It isn't usually tagged 
 + Tennessee
 + Texas
 + Utah
-+ Vermont
++ Vermont -->
 + [Virginia](http://www.djj.virginia.gov/AboutDJJPages/AboutDJJ.aspx)
-+ Washington
+<!-- + Washington
 + West Virginia
 + Wisconsin
-+ Wyoming
++ Wyoming -->
 
 ## International resources
 + UNICEF maintains [country-by-country data](http://data.unicef.org/) stores on member states, including juvenile prosecution and incarceration rates.
