@@ -4,7 +4,7 @@ You're welcome to add resources, or [request help finding a resource](https://gi
 
 ## Unadvertised Data
 
-+ [Let me get that data for you](http://lmgtdfy.usopendata.org/) will scour any website and identify what appear to be data sets -- xls files, 
++ [Let me get that data for you](http://lmgtdfy.usopendata.org/) will scour any website and identify what appear to be data sets -- xls files on any domain. They miss a fair amount, but might sniff out a spreadsheet you couldn't find otherwise. 
 
 ## National Organizations
 ### Gov't Agencies
@@ -33,6 +33,7 @@ You're welcome to add resources, or [request help finding a resource](https://gi
 
 
 ### Independent
++ [Juvenile Justice Information Exchange](http://jjie.org) manages a(http://jjie.org/hub/)
 + [Urban Institute](http://www.urban.org/toolkit/databases/) maintains a number of relevant data sets, including the Federal Justice Statistics Resource Center. 
 + [National Association of Youth Courts](http://www.youthcourt.net/?page_id=24)
 + [Transactional Records Access Clearinghouse](http://trac.syr.edu/) at Syracuse University compiles and publishes extensive data on federal enforcement, staffing and spending. None of it is juvenile specific, but their [immigration project](http://trac.syr.edu/immigration/) tracks deportation backlogs, proceedings and outcomes. They also track a range of data on the [ATF](http://trac.syr.edu/tracatf), [FBI](http://trac.syr.edu/tracfbi) and [IRS](http://trac.syr.edu/tracirs/).
