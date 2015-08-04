@@ -70,11 +70,11 @@ Loads of newsroom publish the data they've worked with. It isn't usually tagged 
 ### State Resources
 Looking for resources on a state you don't see listed? [Let me know!](https://github.com/amandabee/CUNY-data-storytelling/issues)
 
-<!-- + Alabama
++ Alabama
 + Alaska
 + Arizona
 + Arkansas
-+ California
++ [California](http://www.cdcr.ca.gov/Juvenile_Justice/Research_and_Statistics/index.html)
 + Colorado
 + Connecticut
 + Delaware
@@ -83,9 +83,9 @@ Looking for resources on a state you don't see listed? [Let me know!](https://gi
 + Hawaii
 + Idaho
 + Illinois
-+ Indiana -->
++ Indiana 
 + [Iowa](http://www.humanrights.iowa.gov/cjjp/data_resources/index.htmla)
-<!-- + Kansas
++ Kansas
 + Kentucky
 + Louisiana
 + Maine
@@ -114,12 +114,12 @@ Looking for resources on a state you don't see listed? [Let me know!](https://gi
 + Tennessee
 + Texas
 + Utah
-+ Vermont -->
++ Vermont 
 + [Virginia](http://www.djj.virginia.gov/AboutDJJPages/AboutDJJ.aspx)
-<!-- + Washington
++ Washington
 + West Virginia
 + Wisconsin
-+ Wyoming -->
++ Wyoming
 
 ## International resources
 + UNICEF maintains [country-by-country data](http://data.unicef.org/) stores on member states, including juvenile prosecution and incarceration rates.
