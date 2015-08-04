@@ -2,6 +2,10 @@ This list was compiled for John Jay's Tow Fellowship Symposium 2014 in conjuncti
 
 You're welcome to add resources, or [request help finding a resource](https://github.com/amandabee/CUNY-data-storytelling/issues) that isn't listed.
 
+## Ugh, PDFs
+
+Many of these sources provide data in PDFs. A PDF is kind of like a photograph of a spreadsheet. It's nice to look at but you can't do more than gaze lovingly at it, which is pretty annoying. Luckily, there are some great resources for reliably extracting rows and columns from a PDF, including [tabula](http://tabula.nerdpower.org/) (though ... see my [troubleshooting tips](https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/tabula.md) if you're having trouble installing it) and [Cometdocs](http://www.cometdocs.com/) which is available for free if you are a [member of IRE](https://www.ire.org/membership/).
+
 ## Unadvertised Data
 
 + [Let me get that data for you](http://lmgtdfy.usopendata.org/) will scour any website and identify what appear to be data sets -- xls files on any domain. They miss a fair amount, but might sniff out a spreadsheet you couldn't find otherwise.
