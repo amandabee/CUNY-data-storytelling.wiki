@@ -2,7 +2,7 @@ If you're mapping points, you need latitude and longitude coordinates. Geocoding
 
 If you're using CartoDB to map points (rather than shapes), you're guaranteed to hit the cap on their free geocoding service. Honestly, if you have the money, their [rates are competitive](https://cartodb.com/terms#geocodings) and you should go ahead and pay for their excellent services. If, however, you don't have the money, or you didn't realize you should be rationing your requests until it was too late, all is not lost.
 
-This is a rough round up of options. I'll be expanding it as I have a chance to test them out.
+This is a rough round up of options. I'm not teaching currently, so this is liable to get stale fast. I welcome edits that maintain the general tone and priorities here!
 
 ## Promising rumors
 R's ~~ggplot~~ ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
