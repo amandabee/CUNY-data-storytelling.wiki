@@ -5,7 +5,7 @@ If you're using CartoDB to map points (rather than shapes), you're guaranteed to
 This is a rough round up of options. I'm not teaching currently, so this is liable to get stale fast. I welcome edits that maintain the general tone and priorities here!
 
 ## Promising rumors
-R's ~~ggplot~~ ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
+R's ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended. 
 
@@ -38,7 +38,7 @@ Here's a quick and dirty example:
 That worked just fine -- it added `lat` and `lon` columns to my data frame. NB. `paste()` is very similar to Excel or Calc's `=CONCATENATE()`
 
 ## Data Science Toolkit
-If you've never installed a Python package before, take a look at my [CSVkit installation instructions|Tutorial: Installing CSVKit]. If you've never even used the command line, start with [Zed Shaw's tutorial](http://cli.learncodethehardway.org/book/)
+If you've never installed a Python package before, take a look at my [CSVkit installation instructions](./Tutorial:-Installing-CSVKit). If you've never even used the command line, start with [Zed Shaw's tutorial](http://cli.learncodethehardway.org/book/)
 
 I'll take a stab at `dstk` next time I have some addresses to geocode.
  
