@@ -5,15 +5,15 @@ If you're using CartoDB to map points (rather than shapes), you're guaranteed to
 This is a rough round up of options. I'm not teaching currently, so this is liable to get stale fast. I welcome edits that maintain the general tone and priorities here!
 
 ## Promising rumors
-R's ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r).    
+R's ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). [Scroll Down](#r) for a snapshot of how I've used it.
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended. 
 
-Texas A&M has a [free service](http://geoservices.tamu.edu/Services/Geocode/), but I haven't tried it yet.
+Texas A&M offers a [free service](http://geoservices.tamu.edu/Services/Geocode/). 
 
 Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that he uses.  
 
-[GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b)???
+In NYC [GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b), which is maintained by the Department of City Planning, is worth taking a look at.  
 
 The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. Look for the "Address Batch" link in the left-hand nav bar. Have more than 1000? Consider [`split`](http://ss64.com/bash/split.html)! Formatting matters. The Census provides a very handy, if cryptic, sample file at <http://geocoding.geo.census.gov/geocoder/Addresses.csv>:
 
