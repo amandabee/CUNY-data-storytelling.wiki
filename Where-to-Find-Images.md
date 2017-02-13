@@ -19,6 +19,7 @@ Read up on what [Creative Commons licenses](http://creativecommons.org/) mean an
 #### Searches
 * [Google's advanced image search](https://www.google.com/advanced_image_search) lets you specify the terms.
 * [Flickr advanced searches](https://www.flickr.com/search/advanced/?q=bronx%20fire)
+* [Metropolitan Museum Archives](https://ccsearch.creativecommons.org/?search_fields=title&search_fields=tags&search_fields=creator&providers=met) are available through their [Open Access Policy](http://www.metmuseum.org/about-the-met/policies-and-documents/image-resources)
 
 
 #### Clipart and Vector Graphics
