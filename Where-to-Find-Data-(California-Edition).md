@@ -1,5 +1,6 @@
 # Local
 + [San Francisco Public Data](https://datasf.org/opendata/)
++ [Oakland Public Data](https://data.oaklandnet.com/)
 
 # County 
 
