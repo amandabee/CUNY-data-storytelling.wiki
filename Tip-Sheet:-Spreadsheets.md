@@ -4,7 +4,8 @@ Every year, students ask for a guide to important spreadsheet tips and tricks. T
 
 Mary Jo Webster's Favorite Formulas ([PDF](http://extra.twincities.com/car/mj/ExcelClassHandout.pdf)) from NICAR 2011, my own writeup of [=SUMPRODUCT](http://velociraptor.info/notes/?p=1163), an utterly unintuitive tool for counting rows that match two criteria. 
 
-##This is a wiki. Corrections and additions are welcome!
+## This is a wiki. Corrections and additions are welcome!
+You just need to [create a GitHub account]() and you can edit. 
 
 ### A Function For Everything
 Want to know what the mortgage payment on a 30 year, 4.5% loan of $365,291 is? There's a [function for that](https://help.libreoffice.org/Calc/Financial_Functions_Part_One). It's `=PMT(Rate, NPer, PV,FV)` -- or `PMT(0.045/12,30*12,365291,0)`. There are calculators for dang near everything. If you find yourself saying "I wonder if there's a function that will..." go look! Tell you the name of the month that a particular date is in? Yes. The day of the week of a date? Yes. How much interest you've paid on that mortgage after five years? Yes. 
