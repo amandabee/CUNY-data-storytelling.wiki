@@ -49,7 +49,8 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [National Institutes of Health](http://grants.nih.gov/grants/policy/data_sharing/data_sharing_resources.htm)
 + [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html)
 + [CDC](http://www.cdc.gov/datastatistics/)
-- [World Health Organization](http://www.who.int/research/en/), World Bank, NGOs, UN
++ [World Health Organization](http://www.who.int/research/en/), World Bank, NGOs, UN
++ Charles Ornstein at ProPublica compiled an excellent guide to [Covering the Opioid Epidemic With Data](https://docs.google.com/document/d/1JFv1OCl3T0ONs_IHPTAs2KGdcz8Sor5iDBkiwzde9Eg/edit) -- it is a rich round up of health care data sources. 
 
 ### Courts
 + [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
