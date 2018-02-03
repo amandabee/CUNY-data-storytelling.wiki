@@ -10,6 +10,7 @@
 # State Level
 + [California Department of Education](https://www.cde.ca.gov/ds/) keeps extensive data on graduation rates, students and staffing in California
 + [CalAccess](https://calaccess.californiacivicdata.org/downloads/latest/) is a project of the CA Civic Data Coalition that provides quick access to campaign finance data.
++ California Health and Human Services maintains an [extensive open data portal](https://data.chhs.ca.gov/)
 
 # Starting Points for More Research
 + <https://census.usopendata.org/>
