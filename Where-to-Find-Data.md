@@ -70,7 +70,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [Corporation Wiki](http://www.corporationwiki.com) aggregates public records related to US corporations. They're more than a little vague about who is behind the site, but it is [registered to](http://www.whois.com/whois/corporationwiki.com) one Michael Prince of Sagewire Research LLC. As with Wikipedia, this is not the final say, but a good place to start.
 + [US Economics and Statistics Administration](http://www.esa.doc.gov/) is an agency of the Department of Commerce.
 + The US Department of Labor publishes extensive data on [workplace enforcement](http://ogesdw.dol.gov/homePage.php) and extensive data on employment of [women](http://www.esa.doc.gov/) and [veterans](https://www.dol.gov/vets/#)
-
++ [Department of Commerce](https://www.commerce.gov/economicindicators)
 
 ### Immigration Resources
 + [TRAC](http://trac.syr.edu/immigration/index.html) keeps excellent data on US immigration courts, backlogs, proceedings and deportations. 
@@ -117,12 +117,10 @@ The following are some roundups that I haven't had a chance to go through:
 <http://dirtdiggersdigest.org/enforcement>      
 <http://tinyurl.com/mrrokph>     
 <http://openprism.thomaslevine.com>     
+[Sources and tools for data journalism](https://www.journalism.co.uk/news/sources-and-tools-for-data-journalism/s2/a555581/) is a nice roundup of reliable UK data sources.
 
 # See Also
 [This Page](Where-to-Find-Data) [Search Strategies](Search-Strategies-that-work-pretty-well) and [Shapefiles](Where-to-Find-Shapefiles)
-
-## Jump in!
-This page is a wiki. All you need is a Github account and you can add to it!
 
  [4]: http://smartgunlaws.org/
  [5]: http://www.ncsl.org/
