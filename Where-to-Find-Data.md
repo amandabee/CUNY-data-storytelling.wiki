@@ -5,6 +5,9 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 ### Lists of Lists
 + [OKFN Open Data Index](https://index.okfn.org/)
 + [A portal of portals](http://dataportals.org/) -- this is a swamp, though. 
++ [Data.World](https://data.world/) is another swamp, but a rich one.
+
+
 + [Open Data Charter's Anti-Corruption Guide](https://opendatacharter.net/wp-content/themes/proparty/assets/anticorruption_guide.pdf) is a resource for key data sources to examine. 
 
 ### State level data
