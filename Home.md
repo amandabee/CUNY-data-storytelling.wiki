@@ -1,1 +1,1 @@
-Welcome to the CUNY-data-storytelling wiki!
+This is where I store the tipsheets and guides that I keep coming back to in my teaching. 
