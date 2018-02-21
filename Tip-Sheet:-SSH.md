@@ -1,6 +1,6 @@
 If you've got a handle on the command line locally (that is, on your own machine) but you're struggling to sort out how you'd execute commands on a server or, more precisely, on a computer you don't happen to have a keyboard connected to right this moment, the answer is ...
 
-#SSH
+# SSH
 
 SSH, or [Secure Shell](https://en.wikipedia.org/wiki/Secure_Shell), 
 
