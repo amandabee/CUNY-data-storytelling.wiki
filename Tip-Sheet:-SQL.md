@@ -1,4 +1,4 @@
-I'll be (slowly) adding queries here, as I need them.
+This is a loose aggregation of puzzles I've helped students solve.
 
 ## Filling one column with values from another
 
