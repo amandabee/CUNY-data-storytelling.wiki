@@ -2,7 +2,7 @@
 [Reporters Committee for Freedom of the Press](http://www.rcfp.org) has lots of information on US laws.
 The Global Investigative Journalism Network maintains a list of [laws around the world]().
 
-## Search Strategies
+## Search Strategies That Work Pretty Well
 
 + Google it. That's never a bad place to start and it only takes a second. With [advance searches](http://www.google.com/advanced_search) you can limit your search by file type or URL.
 + Figure out who _should_ have the data? Who _might_ have it? Is this information only the NYPD or the IRS can collect? The Departments of City Planning, Buildings, Housing, Finance and Taxation all keep tabs on who owns property in New York City, where that property is located and what it can be used for. If you know who ought to have the numbers you're looking for, you can start your search by asking them. 
