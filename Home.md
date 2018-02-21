@@ -1,1 +1,1 @@
-This is where I store the tipsheets and guides that I keep coming back to in my teaching. 
+This is where I store the tipsheets and guides that I keep coming back to in my teaching. I actually left CUNY (and New York) in 2015, but I still teach -- lately at UC Berkeley -- so I still maintain these resources. 
