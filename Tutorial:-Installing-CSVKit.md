@@ -1,7 +1,9 @@
-Note: there's an [alternate method](http://amandabee.github.io/CUNY-data-skills/hands-on/command.html), a better one if you're planning to do more with Python than just csvkit. 
+There are two methods. One (<#csvkit_only>) is fast and easy, but doesn't get you set up to use other python tools.
+
+# csvkit only
 
 [CSVkit](http://csvkit.readthedocs.org/) is a suite of utilities written in 
-[Python](http://en.wikipedia.org/wiki/Python_%28programming_language%29). It is available as a Python module, which means we can use one of Python's module installers to install it on your computer. OSX ships with easy_install by default, but [like a lot of people](http://stackoverflow.com/questions/3220404/why-use-pip-over-easy-install), I prefer `pip`. In class, I had everyone check to see if pip was installed and it turned out that for almost all of us, it wasn't. 
+[Python](http://en.wikipedia.org/wiki/Python_%28programming_language%29). It is available as a Python module, which means we can use one of Python's module installers to install it on your computer. OSX ships with easy_install by default, but [like a lot of people](http://stackoverflow.com/questions/3220404/why-use-pip-over-easy-install), I prefer `pip`.  But `pip` isn't installed by default.
 
 As it turns out, OSX ships with `easy_install`. This isn't a python class or a programming class, it's a data class and all I really want is to walk you all through how you might dig in to a monster CSV file with some command line tools. For that, it really doesn't matter *how* you install CSVkit as long as you install it. 
 
@@ -36,7 +38,29 @@ Then do `easy_install csvkit` and you should be able to install it just fine. Yo
 
 And then at the terminal, type `source .bashrc` -- then (Finally!) try running `which csvcut` and you should see that it is installed at `User/{your name}/Library/Python/bin` 
 
-
 If you find that CSVkit isn't in your path next time you open Terminal.app, you probably need to open your Preferences and tell Terminal that "Shells open with: Command" where the command is probably `/bin/bash`. 
 
 Why? [It's complicated](http://apple.stackexchange.com/questions/119711/why-mac-os-x-dont-source-bashrc)
+
+
+# Python Setup
+
+The [csvkit installation instructions](http://csvkit.readthedocs.org/en/0.9.1/install.html) tell you to run `pip install csvkit`. They call that simple. It *is* simple if you have `pip` installed and know what it is. But if you don't, we need to take a few steps back.
+
+`csvkit` is a python package, `pip` is a [package manager for Python](https://en.wikipedia.org/wiki/Pip_%28package_manager%29) and python, is a programming language. So what you actually need to do is...
+
+### First: make sure `python` is installed.
+
+Start by running `which python` or `python --version` -- that ought to give you a clue about whether or not you've got python running already. Some versions of OSX ship with python pre-installed.
+
+Python-Guide has great instructions for getting started on [Windows](http://docs.python-guide.org/en/latest/starting/install/win/) or [OSX](http://docs.python-guide.org/en/latest/starting/install/osx/).
+
+Jue Yang's [walk through](https://github.com/jueyang/know-your-tools) on getting setup is another good place to start.
+
+### Second: make sure `pip` is installed.
+
+If you have python but not homebrew, you'll start with `easy_install pip` (or possibly `sudo easy_install pip`). If you went the homebrew route, `brew install pip` should do it.
+
+### Third: install `csvkit`.
+
+Now try running `pip install csvkit` -- if you still get an error, it is time to [ask for help](https://github.com/amandabee/CUNY-data-skills/issues).
