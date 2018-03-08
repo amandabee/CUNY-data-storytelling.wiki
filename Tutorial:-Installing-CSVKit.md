@@ -1,4 +1,4 @@
-There are two methods. One (<#csvkit_only>) is fast and easy, but doesn't get you set up to use other python tools.
+There are two methods. One (csvkit_only) is fast and easy, but doesn't get you set up to use other python tools. The second (at the bottom) takes a bit more setup but will get you set up to do more with python than just run CSVkit. 
 
 # csvkit only
 
