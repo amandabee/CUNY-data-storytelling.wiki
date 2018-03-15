@@ -6,7 +6,9 @@ There are two file types that you'll encounter. A "Shapefile" is actually a .zip
 
 Two great resources: http://www.mappinghacks.com/data/ and http://geocommons.com
 
-And [CUNY's research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) maintains some though the database is not kept up to date, so always look for the source URL. 
+[Tiger](https://www.census.gov/geo/maps-data/data/tiger.html) for census data. 
+
+[CUNY's research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) maintains some though the database is not kept up to date, so always look for the source URL. 
 
 ### International
 
