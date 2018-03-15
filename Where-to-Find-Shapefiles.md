@@ -6,7 +6,7 @@ There are two file types that you'll encounter. A "Shapefile" is actually a .zip
 
 Two great resources: http://www.mappinghacks.com/data/ and http://geocommons.com
 
-And [our own research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) though the database is not kept up to date, so always look for the source URL. 
+And [CUNY's research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) maintains some though the database is not kept up to date, so always look for the source URL. 
 
 ### International
 
@@ -18,17 +18,22 @@ US State Boundaries: http://geocommons.com/overlays/21519
 
 ### Local
 
-http://digitaltutorials.jrn.columbia.edu/?p=1217 
-http://www.nyc.gov/html/dcp/html/bytes/dwndistricts.shtml
+#### SF Bay Area
+There are good data portals for San Francisco, Oakland, Alameda County: they all include shapefiles.
+
+[Transbase](http://transbasesf.org/transbase/) is a great round up of San Francisco data, provided by the Department of Public Health. 
+
+#### NYC
 
 [NYC's data portal](https://nycopendata.socrata.com/) includes lots of curious and obscure data sets including things like shapefiles for NYC BIDs.
 
 https://github.com/jweir/nyc-gov-data/blob/master/data/nyc_data_sets.markdown
 
 ## Finding lat longs:
-Play with what happens when you right click in a Google map and select "What's Here" and ... there's a whole [Geocoding Tip Sheet](./Tip-Sheet:-Geocoding) on this wiki.
+Play with what happens when you right click in a Google map and select "What's Here" and ... there's a whole [Beocoding Tip Sheet
+](./Tip-Sheet:-Geocoding) on this wiki.
 
-# Using Shape Files
+# Using Shape Files in Carto
 In CartoDB, you have to use some SQL to join a data table to a table with polygons in it. 
 
 Here's one example of my query. I have two tables, one called `births2010` and the other `nycd` -- the latter is my shapefile. Both have a column called `borocd` (in `births_by_cd` I used `=CONCATENATE()` to make that column out of two columns, one with the boro code, the other with the district 
