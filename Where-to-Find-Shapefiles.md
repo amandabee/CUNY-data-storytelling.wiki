@@ -4,9 +4,11 @@ There are two file types that you'll encounter. A "Shapefile" is actually a .zip
 
 ## Finding Shapefiles (and KML files)
 
-Two great resources: http://www.mappinghacks.com/data/ and http://geocommons.com
-
-[Tiger](https://www.census.gov/geo/maps-data/data/tiger.html) for census data. 
+Things to try: 
++ [Google Fusion Table search](http://www.google.com/fusiontables/search)
++ [GeoCommons](http://geocommons.com/)
++ [CartoDB's Common Data](https://cunydata.cartodb.com/dashboard/common_data)
++ [Census.gov](https://www.census.gov/geo/maps-data/), especially [Tiger](https://www.census.gov/geo/maps-data/data/tiger.html). 
 
 [CUNY's research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) maintains some though the database is not kept up to date, so always look for the source URL. 
 
