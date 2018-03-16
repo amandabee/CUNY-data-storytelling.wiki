@@ -1,8 +1,15 @@
-If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), I have a [pretty good walkthrough](http://amandabee.github.io/CUNY-data-skills/hands-on/mapping.html) that should help you connect your data to a shapefile. 
+If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), take a look at my [Shapefiles tip sheet](https://github.com/amandabee/CUNY-data-storytelling/wiki/Where-to-Find-Shapefiles).
 
 If you're using CartoDB to map points (rather than shapes), you're guaranteed to hit the cap on their free geocoding service. Honestly, if you have the money, their [rates are competitive](https://cartodb.com/terms#geocodings) and you should go ahead and pay for their excellent services. If, however, you don't have the money, or you didn't realize you should be rationing your requests until it was too late, all is not lost.
 
-This is a rough round up of options. I'm not teaching currently, so this is liable to get stale fast. I welcome edits that maintain the general tone and priorities here!
+This is a rough round up of options. I welcome edits that maintain the general tone and priorities here!
+
++ Peter Aldhous has a great [refine geocoder](https://github.com/paldhous/refine-geocoder)
++ [GPS Visualizer](http://www.gpsvisualizer.com/geocoder/)
++ Fusion Tables will do it, but their terms of service say you have to use that data on a Google Map.
++ Geocoder.us Will do one address at a time, or you can pay for a batch
++ CartoDB gives you a bunch free and you can pay for more.
++ More [suggestions](https://stackoverflow.com/questions/373383/geocoding-libraries)
 
 ## Promising rumors
 R's ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). [Scroll Down](#r) for a snapshot of how I've used it.
@@ -38,7 +45,7 @@ Here's a quick and dirty example:
 That worked just fine -- it added `lat` and `lon` columns to my data frame. NB. `paste()` is very similar to Excel or Calc's `=CONCATENATE()`
 
 ## Data Science Toolkit
-If you've never installed a Python package before, take a look at my [CSVkit installation instructions](./Tutorial:-Installing-CSVKit). If you've never even used the command line, start with [Zed Shaw's tutorial](http://cli.learncodethehardway.org/book/)
+If you've never installed a Python package before, take a look at my [CSVkit installation instructions](./Tutorial:-Installing-CSVKit). If you've never even used the command line, you might need someone who is game to help you find your way around.
 
 I'll take a stab at `dstk` next time I have some addresses to geocode.
  
