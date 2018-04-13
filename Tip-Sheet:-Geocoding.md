@@ -30,6 +30,10 @@ What they mean is that you should submit a CSV in the form `id, street address, 
 
 I have no idea who is behind [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/batch-geocode/) but it does a great job with small batches for free. 
 
+The PostGIS Tiger geocodershould be unaffected by limits, but it's unclear to me whether it will geocode intersections without a zip code being provided. 
+
+I think it is worth reaching out to the UC Berkeley Cartography and GIS Education (CAGE) Lab, to see if they will do the geocoding for you. 
+
 ## R
 R is super powerful but the learning curve is super steep. If you're ready to get to know R, start by getting [RStudio](http://www.rstudio.com/). Seriously. Don't try to use R without it.  R's `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time. 
 
