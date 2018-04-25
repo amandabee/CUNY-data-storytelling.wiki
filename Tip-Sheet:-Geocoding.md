@@ -4,6 +4,7 @@ If you're using CartoDB to map points (rather than shapes), you're guaranteed to
 
 This is a rough round up of options. I welcome edits that maintain the general tone and priorities here!
 
++ https://geocode.localfocus.nl/ is new and promising. 
 + Peter Aldhous has a great [refine geocoder](https://github.com/paldhous/refine-geocoder)
 + [GPS Visualizer](http://www.gpsvisualizer.com/geocoder/)
 + Fusion Tables will do it, but their terms of service say you have to use that data on a Google Map.
