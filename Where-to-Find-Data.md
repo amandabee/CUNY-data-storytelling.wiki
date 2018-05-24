@@ -18,7 +18,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + The National Historical Geographic Information System ([NHGIS](https://www.nhgis.org/) ) provides, free of charge, aggregate census data and GIS-compatible boundary files for the United States between 1790 and 2013. 
 + [United Nations databases](http://data.un.org)
 + [International census data](http://www.census.gov/population/international/links/stat_int.html)
-+ [General Social Survey](http://www3.norc.org/GSS+Website/)
++ [General Social Survey](http://www3.norc.org/GSS+Website/) gathers data on contemporary American society in order to monitor and explain trends and constants in attitudes, behaviors, and attributes. Some questions go back 70+ years. GSS is compiled by NORC, a research organization at University of Chicago.
 + [FedStats](http://www.fedstats.gov/)
 + [FRED](http://research.stlouisfed.org/fred2/) collates 240,000 US and international data sets related to economic indicators. State by state employment and population, for instance. 
 
