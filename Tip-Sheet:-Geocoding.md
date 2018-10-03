@@ -1,6 +1,6 @@
 If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), take a look at my [Shapefiles tip sheet](https://github.com/amandabee/CUNY-data-storytelling/wiki/Where-to-Find-Shapefiles).
 
-If you're using CartoDB to map points (rather than shapes), you're guaranteed to hit the cap on their free geocoding service. Honestly, if you have the money, their [rates are competitive](https://cartodb.com/terms#geocodings) and you should go ahead and pay for their excellent services. If, however, you don't have the money, or you didn't realize you should be rationing your requests until it was too late, all is not lost.
+If you're using Carto to map points (rather than shapes), you're guaranteed to hit the cap on their free geocoding service. Honestly, if you have the money, their [rates are competitive](https://cartodb.com/terms#geocodings) and you should go ahead and pay for their excellent services. If, however, you don't have the money, or you didn't realize you should be rationing your requests until it was too late, all is not lost.
 
 This is a rough round up of options. I welcome edits that maintain the general tone and priorities here!
 
