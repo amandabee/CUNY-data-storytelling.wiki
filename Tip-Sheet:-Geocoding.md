@@ -1,3 +1,1 @@
-This page has moved! 
-
-https://github.com/amandabee/workshops/wiki/Tip-Sheet:-Geocoding
+Since I'm not teaching at CUNY these days, I migrated this wiki to  <https://github.com/amandabee/workshops/wiki/Tip-Sheet:-Geocoding>
