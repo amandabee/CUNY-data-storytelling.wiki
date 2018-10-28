@@ -1,1 +1,1 @@
-This page has moved to <https://github.com/amandabee/workshops/wiki/Where-to-Find-Data-(California-Edition).md>
+Since I'm not teaching at CUNY these days, I migrated this wiki to  <https://github.com/amandabee/workshops/wiki/Where-to-Find-Data-(California-Edition)>
